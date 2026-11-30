@@ -118,6 +118,7 @@ window.TRANSLATIONS = {
       statusTeam: "Team Project",
       statusInProgress: "In Progress",
       githubLinkText: "View on GitHub",
+      linkUnavailable: "Link unavailable",
       items: {
         ufc: {
           title: "UFC Fight Predictor",
@@ -272,6 +273,7 @@ window.TRANSLATIONS = {
       statusTeam: "Командный проект",
       statusInProgress: "В разработке",
       githubLinkText: "Открыть на GitHub",
+      linkUnavailable: "Ссылка недоступна",
       items: {
         ufc: {
           title: "UFC Fight Predictor",
@@ -485,6 +487,7 @@ window.TRANSLATIONS = {
       statusInProgress: "Әзірленуде",
       // TODO: review Kazakh translation
       githubLinkText: "GitHub-та ашу",
+      linkUnavailable: "Сілтеме қолжетімсіз",
       items: {
         ufc: {
           title: "UFC Fight Predictor",

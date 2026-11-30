@@ -561,6 +561,14 @@ main {
   font-size: 0.94rem;
 }
 
+.project-unavailable {
+  align-self: flex-start;
+  background: var(--surface-soft);
+  border-color: var(--border);
+  color: var(--text-muted);
+  font-family: inherit;
+}
+
 /* Plans, Contact, Privacy */
 .info-card-text {
   margin: 0;
