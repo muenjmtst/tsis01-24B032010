@@ -163,14 +163,32 @@
     menuBtn.addEventListener("click", function () {
       var isOpen = nav.classList.contains("is-open");
       setMenuOpen(!isOpen);
+      if (!isOpen) {
+        navLinks[0].focus();
+      }
     });
 
     var navLinks = nav.querySelectorAll("a");
     for (var i = 0; i < navLinks.length; i += 1) {
       navLinks[i].addEventListener("click", function () {
-        setMenuOpen(false);
+        if (nav.classList.contains("is-open")) {
+          setMenuOpen(false);
+          document.getElementById(this.hash.slice(1)).focus({ preventScroll: true });
+        }
       });
     }
+
+    nav.addEventListener("focusout", function (event) {
+      if (event.relatedTarget && !nav.contains(event.relatedTarget) && event.relatedTarget !== menuBtn) {
+        setMenuOpen(false);
+      }
+    });
+
+    window.addEventListener("resize", function () {
+      if (nav.classList.contains("is-open") && !menuBtn.getClientRects().length) {
+        setMenuOpen(false);
+      }
+    });
 
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape" && nav.classList.contains("is-open")) {
@@ -188,6 +206,7 @@
         setMenuOpen(false);
       }
     });
+    document.documentElement.classList.add("menu-ready");
   }
 
   function setupScrollReveal() {
@@ -196,9 +215,6 @@
       window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     if (prefersReduced || !("IntersectionObserver" in window)) {
-      for (var i = 0; i < sections.length; i += 1) {
-        sections[i].classList.add("is-visible");
-      }
       return;
     }
 
@@ -211,7 +227,7 @@
           }
         }
       },
-      { threshold: 0.08, rootMargin: "0px 0px -24px 0px" }
+      { threshold: 0 }
     );
 
     for (var k = 0; k < sections.length; k += 1) {

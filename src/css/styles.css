@@ -108,6 +108,7 @@ a:hover {
 }
 
 .header-inner {
+  max-width: 76rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -224,14 +225,19 @@ main {
 
 .section {
   padding-block: 44px;
-  opacity: 0;
-  transform: translateY(14px);
-  transition: opacity 0.45s ease, transform 0.45s ease;
 }
 
-.section.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+@media (prefers-reduced-motion: no-preference) {
+  .section.is-visible {
+    animation: reveal-section 0.45s ease;
+  }
+
+  @keyframes reveal-section {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+  }
 }
 
 .section-header {
@@ -585,18 +591,41 @@ main {
 }
 
 /* Responsive Breakpoints */
-@media (max-width: 960px) {
-  .menu-btn {
-    display: inline-flex;
+@media (max-width: 75em) {
+  .site-header {
+    position: static;
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
   }
 
   .primary-nav {
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+    order: 1;
+    padding-bottom: 8px;
+  }
+
+  .menu-ready .site-header {
+    position: sticky;
+  }
+
+  .menu-ready .menu-btn {
+    display: inline-flex;
+  }
+
+  .menu-ready .primary-nav {
     display: none;
     position: absolute;
     top: calc(100% + 8px);
     left: 20px;
     right: 20px;
-    flex-direction: column;
+    flex-flow: column nowrap;
+    max-height: calc(100vh - var(--header-height) - 16px);
+    max-height: calc(100dvh - var(--header-height) - 16px);
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
     align-items: stretch;
     background: var(--surface);
     border: 1px solid var(--border);
@@ -605,14 +634,17 @@ main {
     box-shadow: var(--shadow-hover);
   }
 
-  .primary-nav.is-open {
+  .menu-ready .primary-nav.is-open {
     display: flex;
   }
 
-  .primary-nav a {
+  .menu-ready .primary-nav a {
+    flex-shrink: 0;
     padding: 10px 14px;
   }
+}
 
+@media (max-width: 960px) {
   .grid-3,
   .skills-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -675,7 +707,6 @@ main {
     scroll-behavior: auto;
   }
 
-  .section,
   .card,
   .btn,
   .primary-nav a,
@@ -683,8 +714,4 @@ main {
     transition: none;
   }
 
-  .section {
-    opacity: 1;
-    transform: none;
-  }
 }
