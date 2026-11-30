@@ -58,3 +58,9 @@ The approved light layout was implemented at `e4a6e91`. The agent repeated the a
 ## Manual user testing
 
 One participant found the language selector, previous school, available repositories and GitHub contact. They understood why Diabetes had no source link. After the session, the author suggested a direct contact option and supplied an email address. See the [peer test tasks and reported observations](peer-test.md).
+
+## Typography and cold load after publication
+
+T-31 checked the bundled PT Serif face in the Russian and Kazakh introduction. See the last row of the [test register](tests.csv) and the [hosted verification](06_deployment.md#cyrillic-typography-update).
+
+On 30 November 2026, the T-18 size check was repeated locally with site source revision `4d42cc2`. Fresh Chromium contexts at 1280 × 740 px received 414,533 response-body bytes for Russian and Kazakh, and 55,485 for English. The difference was the 359,048-byte font. All three loads met the 1.5 MB budget. The measurement excludes HTTP headers and InfinityFree's browser check. [Per-resource cold-load measurements](evidence/typography-4d42cc2/cold-load.json).

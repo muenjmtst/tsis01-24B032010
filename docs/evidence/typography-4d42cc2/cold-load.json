@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-30",
+  "site_source_revision": "4d42cc2",
+  "method": "Playwright Chromium, fresh browser context for each locale, viewport 1280x740, local Python static server, wait for networkidle and document.fonts.ready. Sum of finished requests’ responseBodySize in bytes. Excludes headers and hosting browser challenge.",
+  "locales": {
+    "ru": {
+      "files": {
+        "css/styles.css?v=2": 7737,
+        "assets/avatar.svg": 239,
+        "index.html": 15308,
+        "js/translations.js": 25009,
+        "js/app.js": 7192,
+        "assets/fonts/pt-serif-regular.ttf": 359048
+      },
+      "total": 414533
+    },
+    "kk": {
+      "files": {
+        "index.html": 15308,
+        "css/styles.css?v=2": 7737,
+        "assets/avatar.svg": 239,
+        "js/translations.js": 25009,
+        "js/app.js": 7192,
+        "assets/fonts/pt-serif-regular.ttf": 359048
+      },
+      "total": 414533
+    },
+    "en": {
+      "files": {
+        "index.html": 15308,
+        "css/styles.css?v=2": 7737,
+        "assets/avatar.svg": 239,
+        "js/translations.js": 25009,
+        "js/app.js": 7192
+      },
+      "total": 55485
+    }
+  }
+}
