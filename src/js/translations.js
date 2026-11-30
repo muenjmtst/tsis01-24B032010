@@ -49,7 +49,6 @@ window.TRANSLATIONS = {
       universityDegree: "B.Sc. in Information Systems",
       universityPeriod: "2024 – 2028 (expected)",
       schoolName: "Gymnasium No. 93",
-      // TODO: Author to confirm official school name in kk/ru/en
       schoolLocation: "Karaganda",
       schoolPeriod: "Graduated 2024"
     },
@@ -202,7 +201,6 @@ window.TRANSLATIONS = {
       universityDegree: "Бакалавриат, «Информационные системы»",
       universityPeriod: "2024 – 2028 (ожидается)",
       schoolName: "Гимназия № 93",
-      // TODO: Author to confirm official school name in kk/ru/en
       schoolLocation: "Караганда",
       schoolPeriod: "Выпуск 2024"
     },
@@ -379,7 +377,7 @@ window.TRANSLATIONS = {
       universityDegree: "Бакалавриат, «Ақпараттық жүйелер»",
       // TODO: review Kazakh translation
       universityPeriod: "2024 – 2028 (күтілуде)",
-      // TODO: review Kazakh translation (confirm official school name in kk)
+      // TODO: review Kazakh translation
       schoolName: "№ 93 гимназия",
       // TODO: review Kazakh translation
       schoolLocation: "Қарағанды",

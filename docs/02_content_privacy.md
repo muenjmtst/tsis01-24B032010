@@ -7,11 +7,11 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Short introduction (AI/ML interest, Information Systems student) | intro | written by author, TODO wording | author | TODO | TODO | TODO |
 | KBTU, B.Sc. Information Systems, 2024-2028 (expected), SITE | education | author's CV | author | TODO | TODO | TODO |
-| Previous high school: Gymnasium No. 93, Karaganda, graduated 2024 (TODO confirm official name in kk/ru/en) | education | author | author | TODO | TODO | TODO |
+| Previous high school: Gymnasium No. 93, Karaganda, graduated 2024 | education | author confirmed the school name as displayed | author | TODO | TODO | TODO |
 | Subjects: Machine Learning; Algorithms and Data Structures (C++); Object-Oriented Programming (Java); Linear Algebra; Calculus; Statistics | subjects | author's CV | author | TODO | TODO | TODO |
 | Technical skills: Python, C++, Java, SQL; NumPy, pandas, scikit-learn, Matplotlib, GeoPandas, Django, Django REST Framework, FastAPI; Git, Jupyter Notebook, Postman, Docker | projects | author's CV | author | TODO | TODO | TODO |
 | Project: UFC Fight Predictor (Python, scikit-learn, FastAPI, Docker) + GitHub link | projects | author's CV and GitHub | author | TODO | TODO | TODO |
-| Project: Diabetes Prediction, Intro to ML team project, author's role EDA Lead (Pima Indians Diabetes dataset, third-party data) | projects | author's CV | author and team | TODO | TODO | TODO |
+| Project: Diabetes Prediction, Intro to ML team project, author's role EDA Lead (Pima Indians Diabetes dataset, third-party data) | projects | author's CV; author confirmed the EDA Lead role | author and team | TODO | TODO | TODO |
 | Project: Business Location AI, in progress (Python, GeoPandas) | projects | author's CV | author | TODO | TODO | TODO |
 | Languages: Russian, Kazakh, English | activities | author's CV | author | TODO | TODO | TODO |
 | Hobbies: music and guitar, gym, wrestling and MMA, marathon running, gaming | activities | author | author | TODO | TODO | TODO |
