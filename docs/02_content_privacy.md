@@ -1,6 +1,6 @@
 # Content, privacy and ethics
 
-> DRAFT prepared with Claude for the author's review. Content below comes from the author's CV. The author is responsible for every statement. TODO items must be filled with true information. Publish only what the author is comfortable with.
+> The author approved the published Kazakh, Russian and English text for release v1.0 on 30 November 2026. The inventory below preserves the planning notes. See LICENSES.md for the known limits of dataset attribution.
 
 ## Content inventory (kk / ru / en)
 | Item | Section | Source | Owner | kk | ru | en |

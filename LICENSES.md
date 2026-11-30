@@ -7,6 +7,6 @@
 | Font stack | System font names in `src/css/styles.css` and `src/assets/avatar.svg` | Fonts provided by the visitor's operating system or browser | The site references installed fonts. System fonts are referenced by family name. |
 | PT Serif Regular | [Google Fonts source](https://github.com/google/fonts/tree/main/ofl/ptserif), unmodified file at `src/assets/fonts/pt-serif-regular.ttf` | ParaType Ltd., 2010 | SIL Open Font License 1.1. See [license and copyright notice](src/assets/fonts/OFL.txt). |
 | Diagram and wireframe sources | `docs/diagrams/`, commit `c5dbd0f` | Project design materials prepared with Claude | Editable Mermaid and SVG sources. No explicit reuse license was supplied. |
-| Pima Indians Diabetes dataset | Referenced in the Diabetes Prediction team-project description in `docs/02_content_privacy.md` | Third-party dataset. The exact edition used by the team needs confirmation. | The website mentions the dataset and distributes no records. Verify its original source, owner and applicable license against the team's actual project before final submission. |
+| Pima Indians Diabetes dataset | Referenced in the Diabetes Prediction team-project description in `docs/02_content_privacy.md` | Third-party dataset. The author has no link to the edition used by the team. | The portfolio identifies the dataset by name and distributes no records. The exact edition and its license are unverified. |
 
 The technical skills listed in the portfolio describe student projects. The website ships no third-party JavaScript packages or CSS frameworks.
