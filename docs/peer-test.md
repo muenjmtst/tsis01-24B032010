@@ -1,6 +1,6 @@
 # Peer usability test
 
-**Duration** 5–7 minutes. **Participant** One person other than the author. **Status** Blank session sheet.
+**Planned duration** 5–7 minutes. One participant tested the portfolio. The author reported the observations below.
 
 Open the actual portfolio on the test device. Use the local file or preview for a local session, or the HTTPS URL after deployment. On a phone, use a copy or URL the phone can actually open. Record which version was used. Let the participant choose a language they read. Ask them to think aloud. Give them one task at a time and record any help you provide.
 
@@ -13,17 +13,13 @@ Open the actual portfolio on the test device. Use the local file or preview for 
 
 **Closing question:** Which moment was least clear, and what would you change first?
 
-## Observation sheet
+## Observations reported by the author
 
-Date and local time ______ · Participant alias ______ · Device and browser ______ · Language ______ · Site version/URL or commit ______
+| Task | Observed outcome |
+| --- | --- |
+| Language | The participant immediately found the language selector. Persistence after refreshing was not reported. |
+| Education | The participant found the previous school. Landscape navigation to the privacy section was not reported. |
+| Projects | The participant opened the available repositories and understood that Diabetes Prediction had no source link. |
+| Contact | The participant found the GitHub profile, the contact method available during the session. |
 
-| Task | Outcome (unaided / helped / unable) | What the participant did or said | Help given or defect |
-| --- | --- | --- | --- |
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-
-Closing feedback ______
-
-Record actual observations. Where a task was skipped, write “not run”. Use a participant alias and omit private contact details. If a defect is found, record its steps, fix and later retest separately.
+The author reported that the participant found the site clear overall. The author then suggested adding a direct contact method. The email link was added after this session. Device, browser, language and session duration were not recorded.

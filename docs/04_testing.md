@@ -47,7 +47,7 @@ The agent added and executed T-15 through T-28 against repository commit `a5f211
 
 The evidence for AC-01, AC-03, AC-04 and AC-05 continues to include the corresponding Stage 3 rows above. AC-06 also has T-19. AC-07 retains the Stage 3 width matrix, supplemented by the width assertions in both compatibility cases. Extra checks without an AC ID are allowed by the Submission Guide.
 
-Forms, authentication and server-side input validation are inapplicable to this static site. The remaining quality evidence is a real session with another person, the student's language/content approval, and live HTTPS, assets, privacy and desktop/mobile checks after InfinityFree deployment. The alternative visual concepts are proposals. Repeat affected layout, contrast, language and navigation checks if a redesign is implemented.
+Forms, authentication and server-side input validation are inapplicable to this static site. At the end of the initial audit, outstanding items included a real session with another person, the student's language/content approval, and live HTTPS, assets, privacy and desktop/mobile checks after InfinityFree deployment. The alternative visual concepts are proposals. Repeat affected layout, contrast, language and navigation checks if a redesign is implemented.
 
 ## Editorial redesign regression
 
@@ -57,4 +57,4 @@ The approved light layout was implemented at `e4a6e91`. The agent repeated the a
 
 ## Manual user testing
 
-Use the [five-minute peer session and blank observation sheet](peer-test.md). Participant results are pending.
+One participant found the language selector, previous school, available repositories and GitHub contact. They understood why Diabetes had no source link. After the session, the author suggested a direct contact option and supplied an email address. See the [peer test tasks and reported observations](peer-test.md).
