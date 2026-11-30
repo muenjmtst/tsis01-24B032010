@@ -14,7 +14,8 @@ window.TRANSLATIONS = {
     nav: {
       skipToContent: "Skip to main content",
       brand: "David Sebelev",
-      menuLabel: "Open navigation menu",
+      menuLabel: "Navigation menu",
+      landmark: "Primary navigation",
       intro: "Intro",
       education: "Education",
       subjects: "Subjects",
@@ -167,7 +168,8 @@ window.TRANSLATIONS = {
     nav: {
       skipToContent: "Перейти к основному содержимому",
       brand: "Давид Себелев",
-      menuLabel: "Открыть меню навигации",
+      menuLabel: "Меню навигации",
+      landmark: "Основная навигация",
       intro: "О себе",
       education: "Образование",
       subjects: "Предметы",
@@ -212,7 +214,7 @@ window.TRANSLATIONS = {
       items: {
         ml: {
           title: "Машинное обучение",
-          tag: "Core"
+          tag: "Базовый"
         },
         ads: {
           title: "Алгоритмы и структуры данных",
@@ -325,7 +327,8 @@ window.TRANSLATIONS = {
       skipToContent: "Негізгі мазмұнға өту",
       brand: "Давид Себелев",
       // TODO: review Kazakh translation
-      menuLabel: "Навигация мәзірін ашу",
+      menuLabel: "Навигация мәзірі",
+      landmark: "Негізгі навигация",
       // TODO: review Kazakh translation
       intro: "Өзім туралы",
       // TODO: review Kazakh translation
@@ -394,7 +397,7 @@ window.TRANSLATIONS = {
         ml: {
           // TODO: review Kazakh translation
           title: "Машиналық оқыту",
-          tag: "Core"
+          tag: "Негізгі"
         },
         ads: {
           // TODO: review Kazakh translation

@@ -17,7 +17,7 @@
         <span data-i18n="nav.brand">David Sebelev</span>
       </a>
 
-      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+      <nav id="primary-nav" class="primary-nav" data-i18n-attr="aria-label:nav.landmark" aria-label="Primary navigation">
         <a href="#intro" data-i18n="nav.intro">Intro</a>
         <a href="#education" data-i18n="nav.education">Education</a>
         <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
@@ -30,9 +30,9 @@
 
       <div class="header-controls">
         <div class="lang-switcher" role="group" data-i18n-attr="aria-label:lang.switcherLabel" aria-label="Language selector">
-          <button type="button" class="lang-btn" data-testid="lang-kk" aria-pressed="false" data-i18n="lang.kk">KK</button>
-          <button type="button" class="lang-btn" data-testid="lang-ru" aria-pressed="false" data-i18n="lang.ru">RU</button>
-          <button type="button" class="lang-btn is-active" data-testid="lang-en" aria-pressed="true" data-i18n="lang.en">EN</button>
+          <button type="button" disabled class="lang-btn" data-testid="lang-kk" aria-pressed="false" data-i18n="lang.kk">KK</button>
+          <button type="button" disabled class="lang-btn" data-testid="lang-ru" aria-pressed="false" data-i18n="lang.ru">RU</button>
+          <button type="button" disabled class="lang-btn is-active" data-testid="lang-en" aria-pressed="true" data-i18n="lang.en">EN</button>
         </div>
 
         <button
@@ -42,7 +42,7 @@
           aria-expanded="false"
           aria-controls="primary-nav"
           data-i18n-attr="aria-label:nav.menuLabel"
-          aria-label="Open navigation menu"
+          aria-label="Navigation menu"
         >
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
             <line x1="3" y1="6" x2="21" y2="6"></line>

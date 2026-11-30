@@ -9,7 +9,6 @@
 
   var SUPPORTED_LANGS = ["kk", "ru", "en"];
   var STORAGE_KEY = "site_lang";
-  var missingKeys = [];
 
   function readSavedLang() {
     try {
@@ -68,10 +67,6 @@
       return value;
     }
 
-    // Fall back to English and track missing key for testing.
-    if (missingKeys.indexOf(lang + ":" + key) === -1) {
-      missingKeys.push(lang + ":" + key);
-    }
     var fallback = resolveKey(translations.en, key);
     return fallback !== undefined ? fallback : "";
   }
@@ -138,7 +133,8 @@
     for (var i = 0; i < SUPPORTED_LANGS.length; i += 1) {
       (function (code) {
         var btn = document.querySelector('[data-testid="lang-' + code + '"]');
-        if (btn) {
+        if (btn && window.TRANSLATIONS[code]) {
+          btn.disabled = false;
           btn.addEventListener("click", function () {
             applyLanguage(code);
             saveLang(code);
@@ -236,9 +232,11 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    var initialLang = detectInitialLang();
-    applyLanguage(initialLang);
-    setupLanguageSwitcher();
+    if (window.TRANSLATIONS && window.TRANSLATIONS.en) {
+      var initialLang = detectInitialLang();
+      applyLanguage(window.TRANSLATIONS[initialLang] ? initialLang : "en");
+      setupLanguageSwitcher();
+    }
     setupMobileMenu();
     setupScrollReveal();
   });

@@ -190,7 +190,11 @@ a:hover {
   transition: background-color 0.18s ease, color 0.18s ease;
 }
 
-.lang-btn:hover {
+.lang-btn:disabled {
+  cursor: default;
+}
+
+.lang-btn:enabled:hover {
   color: var(--text);
   background: var(--surface-soft);
 }
