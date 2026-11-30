@@ -1,1 +1,31 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch the site language between Kazakh, Russian and English on every main page",high,1
+FR-02,FR,,Site has an introduction section with a short self-presentation of the author,high,1
+FR-03,FR,,"Site has an education section: KBTU, major (Information Systems, SITE) and previous high school",high,1
+FR-04,FR,,Site lists completed subjects or a learning portfolio with accurate descriptions,medium,1
+FR-05,FR,,"Site shows hobbies, achievements and extracurricular activities",medium,1
+FR-06,FR,,Site shows projects and technical skills with links to public GitHub repositories (only links that are safe to publish),high,1
+FR-07,FR,,"Site has a future plans section (study and career), stated honestly",medium,1
+FR-08,FR,,Site provides a contact method that does not expose private data (email link or professional profile links),high,2
+FR-09,FR,,Site has a short privacy statement in all three languages,high,2
+FR-10,FR,,Visitor can navigate to every section from a menu that works on desktop and mobile,high,2
+NFR-01,NFR,,Responsiveness: all pages are usable from 375 px to desktop width; no horizontal scrolling at 375 px,high,1
+NFR-02,NFR,,"Accessibility: semantic HTML, alt text on every image, keyboard-operable navigation and language buttons, sufficient colour contrast",high,1
+NFR-03,NFR,,"Privacy: the site and repository contain no phone number, home address, grades, documents or private photos",high,1
+NFR-04,NFR,,Security: site is served over HTTPS only; no secrets in the repository or its history; no insecure (http://) assets; external links use rel=noopener,high,1
+NFR-05,NFR,,Performance: images are optimised and the first page load transfers less than 1.5 MB,medium,2
+NFR-06,NFR,,"Maintainability: translated text is kept separate from markup; README.md and AGENTS.md describe scope, commands and conventions",medium,2
+US-01,US,FR-01,"As a visitor I want to read the site in Russian, Kazakh or English so that I understand it in my own language",high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all visible text is Russian and <html lang> is ru",high,1
+AC-02,AC,US-01,"Given any main page, When I select KK or EN, Then all visible text and the page title switch to that language and <html lang> is kk or en",high,1
+US-02,US,FR-03,As a recruiter I want to see the author's education and major so that I can judge his background,high,1
+AC-03,AC,US-02,"Given the education section, When I open it, Then I see KBTU, the major and the previous high school in the selected language",high,1
+US-03,US,FR-06,As a visitor I want to open the author's projects so that I can see evidence of his skills,high,1
+AC-04,AC,US-03,"Given the projects section, When I click a project link, Then the public GitHub repository opens over HTTPS in a new tab",high,1
+US-04,US,FR-07,As a visitor I want to read the author's future plans so that I understand his direction,medium,1
+AC-05,AC,US-04,"Given the plans section, When I open it, Then I see an honest plans statement in all three languages",medium,1
+US-05,US,FR-08,As a visitor I want a simple way to contact the author so that I can reach him without seeing private data,high,2
+AC-06,AC,US-05,"Given the contact section, When I click the contact link, Then my mail client or the professional profile opens and no phone number or address is shown",high,2
+US-06,US,NFR-01,As a mobile visitor I want the site to fit my phone screen so that I can read it without zooming or sideways scrolling,high,2
+AC-07,AC,US-06,"Given a 375 px wide screen, When I scroll any page, Then there is no horizontal scrolling and the menu is reachable",high,2
+AC-08,AC,US-06,"Given a phone, When I open the menu button and pick a section, Then the page scrolls to that section",medium,2
