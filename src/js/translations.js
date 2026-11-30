@@ -149,7 +149,7 @@ window.TRANSLATIONS = {
     privacy: {
       heading: "Privacy & Attribution",
       subtitle: "Data minimization and transparency",
-      statement: "This is a static personal website with no backend, no cookies, no analytics trackers, and no forms that store user data. Browser localStorage is used solely to remember your chosen language (kk, ru, or en), and the site works normally if storage is disabled. No phone number, home address, student ID, grades, or private documents are published here.",
+      statement: "This static portfolio uses no analytics or forms that store visitor data. InfinityFree sets a technical cookie (__test) to check the browser. Browser localStorage is used solely to remember your chosen language (kk, ru, or en), and the site works normally if storage is disabled. No phone number, home address, student ID, grades, or private documents are published here.",
       datasetNote: "Third-party data note: the Diabetes Prediction team project uses the public Pima Indians Diabetes dataset."
     },
     footer: {
@@ -301,7 +301,7 @@ window.TRANSLATIONS = {
     privacy: {
       heading: "Приватность и источники",
       subtitle: "Минимизация данных и прозрачность",
-      statement: "Это статический персональный сайт без серверной части, без cookie, без систем аналитики и без форм, сохраняющих данные посетителей. Локальное хранилище браузера (localStorage) используется только для сохранения выбранного языка (kk, ru или en), при этом сайт корректно работает и при отключённом хранилище. На сайте не публикуются номер телефона, домашний адрес, студенческий ID, оценки или личные документы.",
+      statement: "На этом сайте нет аналитики и форм, которые сохраняют данные посетителей. Для проверки браузера InfinityFree устанавливает служебный файл cookie (__test). Локальное хранилище браузера (localStorage) используется только для сохранения выбранного языка (kk, ru или en), при этом сайт корректно работает и при отключённом хранилище. На сайте не публикуются номер телефона, домашний адрес, студенческий ID, оценки или личные документы.",
       datasetNote: "Примечание о сторонних данных: в командном проекте Diabetes Prediction использован открытый датасет Pima Indians Diabetes."
     },
     footer: {
@@ -526,7 +526,7 @@ window.TRANSLATIONS = {
       // TODO: review Kazakh translation
       subtitle: "Деректерді барынша азайту және ашықтық",
       // TODO: review Kazakh translation
-      statement: "Бұл — серверлік бөлігі жоқ, cookie файлдарын, аналитика трекерлерін және пайдаланушы деректерін сақтайтын формаларды қолданбайтын статикалық жеке сайт. Браузердің localStorage қоймасы тек таңдалған тілді (kk, ru немесе en) есте сақтау үшін қолданылады, ал қойма өшірілген жағдайда да сайт қалыпты жұмыс істейді. Мұнда телефон нөмірі, үй мекенжайы, студенттік ID, бағалар немесе жеке құжаттар жарияланбайды.",
+      statement: "Бұл сайтта аналитика құралдары мен келушілердің деректерін сақтайтын формалар жоқ. InfinityFree браузерді тексеру үшін қызметтік cookie файлын (__test) орнатады. Браузердің localStorage қоймасы тек таңдалған тілді (kk, ru немесе en) есте сақтау үшін қолданылады, ал қойма өшірілген жағдайда да сайт қалыпты жұмыс істейді. Мұнда телефон нөмірі, үй мекенжайы, студенттік ID, бағалар немесе жеке құжаттар жарияланбайды.",
       // TODO: review Kazakh translation
       datasetNote: "Үшінші тарап деректері туралы ескерту: Diabetes Prediction командалық жобасында ашық Pima Indians Diabetes деректер жинағы пайдаланылды."
     },
