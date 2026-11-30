@@ -2,7 +2,7 @@
 
 The portfolio went live on 30 November 2026 on the free InfinityFree hosting plan. [Open the portfolio](https://david-sebelev.infy.click/).
 
-The deployed source revision is `834147d`. The contents of `src/` were uploaded to `htdocs/`, including the HTTPS redirect in `.htaccess`.
+The initial launch used source revision `834147d`. The contents of `src/` were uploaded to `htdocs/`, including the HTTPS redirect in `.htaccess`.
 
 ## Checks on the hosted site
 
@@ -14,3 +14,7 @@ The deployed source revision is `834147d`. The contents of `src/` were uploaded 
 - The content itself supports a JavaScript-free fallback. Visitors may need JavaScript to pass InfinityFree’s initial browser check.
 
 [Browser observations and hashes](evidence/launch-834147d/live.json) · [Desktop](evidence/launch-834147d/desktop.png) · [Mobile](evidence/launch-834147d/mobile.png)
+
+## Cyrillic typography update
+
+Source revision `4d42cc2` was deployed on 30 November 2026. The served HTML, CSS, font and license matched the local files. Chromium rendered the entire Russian and Kazakh introduction in the bundled PT Serif at five widths from 320 to 1280 px. [Published Kazakh introduction at 375 px](evidence/typography-4d42cc2/live-kk-375.png).
