@@ -1,6 +1,6 @@
 # AI workflow and agentic review
 
-The initial review compared commit `4887709` with the course PDFs, requirements, content inventory and design. The agent inspected the source, used ECC Chrome DevTools and tested the website in a browser. The [initial audit](evidence/review-4887709/audit.md) preserves the original findings. The student approved the technical fixes, specified a disabled Diabetes button and deferred personal disclosures and editorial approval. Independent student checks and a rejected suggestion have not been recorded.
+The initial review compared commit `4887709` with the course PDFs, requirements, content inventory and design. The agent inspected the source, used ECC Chrome DevTools and tested the website in a browser. The [initial audit](evidence/review-4887709/audit.md) preserves the original findings. The student approved the technical fixes, specified a disabled Diabetes button and deferred personal disclosures and editorial approval. The author later checked the public site on a phone and computer and confirmed the repaired Kazakh typography. The author’s decision on the proposed removal of the Diabetes control is recorded below.
 
 | ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
 | --- | --- | --- | --- | --- |
@@ -16,5 +16,6 @@ The initial review compared commit `4887709` with the course PDFs, requirements,
 | R-10 | Complete README and document asset provenance | technical work completed, rights confirmation pending | Runtime assets can be traced to files and commits. Exact dataset edition and rights need author confirmation. | README.md and LICENSES.md |
 | R-11 | Use a local favicon | implemented under general technical approval | Existing avatar already provides a local image | 88b8f0e, browser network record in docs/04_testing.md |
 | R-12 | Remove unused missing-key bookkeeping and verify dictionary parity | implemented under general technical approval | The key check also detects a deliberate fixture omission | 694b34e, T-03 |
+| R-13 | Remove the Diabetes source button when there is no public URL | rejected | The author explicitly asked to keep a visible unavailable button. In the peer session the participant understood why the source could not be opened. | [Review proposal](../ai/exchange-06.md), [author decision](../ai/exchange-04.md), 88b8f0e, T-07, [peer test](peer-test.md) |
 
 A visual inspection during retesting found that hover styling masked the selected language color. Commit `aacb6ba` restored the selected state and the final matrix checked its computed color in every width/language combination.
