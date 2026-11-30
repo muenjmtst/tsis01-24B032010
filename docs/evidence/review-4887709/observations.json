@@ -1,0 +1,580 @@
+{
+  "browser": "159.0.8154.6",
+  "langs": {
+    "en": {
+      "lang": "en",
+      "title": "David Sebelev — Information Systems Student | KBTU",
+      "description": "Personal website of David Sebelev, B.Sc. Information Systems student at KBTU interested in AI, machine learning, and computer vision.",
+      "badText": [],
+      "badAttrs": 0,
+      "tag": "Core",
+      "nav": "Primary navigation",
+      "alt": "Geometric portrait illustration with initials DS for David Sebelev",
+      "selection": [
+        "EN"
+      ],
+      "edu": "Education\n\nAcademic background\n\nKazakh-British Technical University (KBTU)\n\nSchool of Information Technology and Engineering (SITE)\n\nB.Sc. in Information Systems\n\n2024 – 2028 (expected)\nGymnasium No. 93\n\nKaraganda\n\nGraduated 2024",
+      "plans": "Future Plans\n\nStudy and technical direction\n\nContinue studying machine learning and deep learning, with a focus on computer vision."
+    },
+    "kk": {
+      "lang": "kk",
+      "title": "Давид Себелев — «Ақпараттық жүйелер» студенті | ҚБТУ",
+      "description": "ҚБТУ-дың «Ақпараттық жүйелер» бакалавриат бағдарламасының студенті, ЖИ, машиналық оқыту және компьютерлік көруге қызығатын Давид Себелевтің жеке сайты.",
+      "badText": [],
+      "badAttrs": 0,
+      "tag": "Core",
+      "nav": "Primary navigation",
+      "alt": "Давид Себелевтің DS бастапқы әріптері бар геометриялық иллюстрациясы",
+      "selection": [
+        "KK"
+      ],
+      "edu": "Білім\n\nОқу жолы\n\nҚазақстан-Британ техникалық университеті (ҚБТУ)\n\nАқпараттық технологиялар және инженерия мектебі (SITE)\n\nБакалавриат, «Ақпараттық жүйелер»\n\n2024 – 2028 (күтілуде)\n№ 93 гимназия\n\nҚарағанды\n\n2024 жылы бітірген",
+      "plans": "Болашақ жоспарлар\n\nОқу және техникалық бағыт\n\nКомпьютерлік көруге баса назар аудара отырып, машиналық оқыту мен терең оқытуды оқуды жалғастыру."
+    },
+    "ru": {
+      "lang": "ru",
+      "title": "Давид Себелев — Студент «Информационные системы» | КБТУ",
+      "description": "Личный сайт Давида Себелева, студента бакалавриата «Информационные системы» в КБТУ, интересующегося ИИ, машинным обучением и компьютерным зрением.",
+      "badText": [],
+      "badAttrs": 0,
+      "tag": "Core",
+      "nav": "Primary navigation",
+      "alt": "Геометрическая иллюстрация-портрет с инициалами DS для Давида Себелева",
+      "selection": [
+        "RU"
+      ],
+      "edu": "Образование\n\nУчебный путь\n\nКазахстанско-Британский технический университет (КБТУ)\n\nШкола информационных технологий и инженерии (SITE)\n\nБакалавриат, «Информационные системы»\n\n2024 – 2028 (ожидается)\nГимназия № 93\n\nКараганда\n\nВыпуск 2024",
+      "plans": "Планы на будущее\n\nНаправление обучения и развития\n\nПродолжать изучать машинное обучение и глубокое обучение с фокусом на компьютерное зрение."
+    }
+  },
+  "sizes": {
+    "1440-en": {
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "buttonRight": 1246,
+      "clipped": []
+    },
+    "1440-kk": {
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "buttonRight": 1319,
+      "clipped": []
+    },
+    "1440-ru": {
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "buttonRight": 1272,
+      "clipped": []
+    },
+    "1100-en": {
+      "viewport": 1100,
+      "documentWidth": 1100,
+      "buttonRight": 1076,
+      "clipped": []
+    },
+    "1100-kk": {
+      "viewport": 1100,
+      "documentWidth": 1153,
+      "buttonRight": 1149,
+      "clipped": [
+        "lang-ru",
+        "lang-en"
+      ]
+    },
+    "1100-ru": {
+      "viewport": 1100,
+      "documentWidth": 1106,
+      "buttonRight": 1102,
+      "clipped": [
+        "lang-en"
+      ]
+    },
+    "1024-en": {
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "buttonRight": 1000,
+      "clipped": []
+    },
+    "1024-kk": {
+      "viewport": 1024,
+      "documentWidth": 1153,
+      "buttonRight": 1149,
+      "clipped": [
+        "lang-kk",
+        "lang-ru",
+        "lang-en"
+      ]
+    },
+    "1024-ru": {
+      "viewport": 1024,
+      "documentWidth": 1106,
+      "buttonRight": 1102,
+      "clipped": [
+        "lang-kk",
+        "lang-ru",
+        "lang-en"
+      ]
+    },
+    "961-en": {
+      "viewport": 961,
+      "documentWidth": 961,
+      "buttonRight": 937,
+      "clipped": []
+    },
+    "961-kk": {
+      "viewport": 961,
+      "documentWidth": 1153,
+      "buttonRight": 1149,
+      "clipped": [
+        "Құпиялылық",
+        "lang-kk",
+        "lang-ru",
+        "lang-en"
+      ]
+    },
+    "961-ru": {
+      "viewport": 961,
+      "documentWidth": 1106,
+      "buttonRight": 1102,
+      "clipped": [
+        "Приватность",
+        "lang-kk",
+        "lang-ru",
+        "lang-en"
+      ]
+    },
+    "960-en": {
+      "viewport": 960,
+      "documentWidth": 960,
+      "buttonRight": 888,
+      "clipped": []
+    },
+    "960-kk": {
+      "viewport": 960,
+      "documentWidth": 960,
+      "buttonRight": 888,
+      "clipped": []
+    },
+    "960-ru": {
+      "viewport": 960,
+      "documentWidth": 960,
+      "buttonRight": 888,
+      "clipped": []
+    },
+    "768-en": {
+      "viewport": 768,
+      "documentWidth": 768,
+      "buttonRight": 696,
+      "clipped": []
+    },
+    "768-kk": {
+      "viewport": 768,
+      "documentWidth": 768,
+      "buttonRight": 696,
+      "clipped": []
+    },
+    "768-ru": {
+      "viewport": 768,
+      "documentWidth": 768,
+      "buttonRight": 696,
+      "clipped": []
+    },
+    "375-en": {
+      "viewport": 375,
+      "documentWidth": 375,
+      "buttonRight": 313,
+      "clipped": []
+    },
+    "375-kk": {
+      "viewport": 375,
+      "documentWidth": 375,
+      "buttonRight": 313,
+      "clipped": []
+    },
+    "375-ru": {
+      "viewport": 375,
+      "documentWidth": 375,
+      "buttonRight": 313,
+      "clipped": []
+    }
+  },
+  "navigation": {
+    "1440-kk": [
+      [
+        "#intro",
+        "#intro",
+        69,
+        "false"
+      ],
+      [
+        "#education",
+        "#education",
+        84,
+        "false"
+      ],
+      [
+        "#subjects",
+        "#subjects",
+        84,
+        "false"
+      ],
+      [
+        "#activities",
+        "#activities",
+        84,
+        "false"
+      ],
+      [
+        "#projects",
+        "#projects",
+        84,
+        "false"
+      ],
+      [
+        "#plans",
+        "#plans",
+        84,
+        "false"
+      ],
+      [
+        "#contact",
+        "#contact",
+        84,
+        "false"
+      ],
+      [
+        "#privacy",
+        "#privacy",
+        393,
+        "false"
+      ]
+    ],
+    "1440-ru": [
+      [
+        "#intro",
+        "#intro",
+        69,
+        "false"
+      ],
+      [
+        "#education",
+        "#education",
+        84,
+        "false"
+      ],
+      [
+        "#subjects",
+        "#subjects",
+        84,
+        "false"
+      ],
+      [
+        "#activities",
+        "#activities",
+        84,
+        "false"
+      ],
+      [
+        "#projects",
+        "#projects",
+        84,
+        "false"
+      ],
+      [
+        "#plans",
+        "#plans",
+        84,
+        "false"
+      ],
+      [
+        "#contact",
+        "#contact",
+        97,
+        "false"
+      ],
+      [
+        "#privacy",
+        "#privacy",
+        416,
+        "false"
+      ]
+    ],
+    "1440-en": [
+      [
+        "#intro",
+        "#intro",
+        69,
+        "false"
+      ],
+      [
+        "#education",
+        "#education",
+        84,
+        "false"
+      ],
+      [
+        "#subjects",
+        "#subjects",
+        84,
+        "false"
+      ],
+      [
+        "#activities",
+        "#activities",
+        84,
+        "false"
+      ],
+      [
+        "#projects",
+        "#projects",
+        84,
+        "false"
+      ],
+      [
+        "#plans",
+        "#plans",
+        84,
+        "false"
+      ],
+      [
+        "#contact",
+        "#contact",
+        122,
+        "false"
+      ],
+      [
+        "#privacy",
+        "#privacy",
+        441,
+        "false"
+      ]
+    ],
+    "375-kk": [
+      [
+        "#intro",
+        "#intro",
+        69,
+        "false"
+      ],
+      [
+        "#education",
+        "#education",
+        84,
+        "false"
+      ],
+      [
+        "#subjects",
+        "#subjects",
+        84,
+        "false"
+      ],
+      [
+        "#activities",
+        "#activities",
+        84,
+        "false"
+      ],
+      [
+        "#projects",
+        "#projects",
+        84,
+        "false"
+      ],
+      [
+        "#plans",
+        "#plans",
+        84,
+        "false"
+      ],
+      [
+        "#contact",
+        "#contact",
+        84,
+        "false"
+      ],
+      [
+        "#privacy",
+        "#privacy",
+        84,
+        "false"
+      ]
+    ],
+    "375-ru": [
+      [
+        "#intro",
+        "#intro",
+        69,
+        "false"
+      ],
+      [
+        "#education",
+        "#education",
+        84,
+        "false"
+      ],
+      [
+        "#subjects",
+        "#subjects",
+        84,
+        "false"
+      ],
+      [
+        "#activities",
+        "#activities",
+        84,
+        "false"
+      ],
+      [
+        "#projects",
+        "#projects",
+        84,
+        "false"
+      ],
+      [
+        "#plans",
+        "#plans",
+        84,
+        "false"
+      ],
+      [
+        "#contact",
+        "#contact",
+        84,
+        "false"
+      ],
+      [
+        "#privacy",
+        "#privacy",
+        84,
+        "false"
+      ]
+    ],
+    "375-en": [
+      [
+        "#intro",
+        "#intro",
+        69,
+        "false"
+      ],
+      [
+        "#education",
+        "#education",
+        84,
+        "false"
+      ],
+      [
+        "#subjects",
+        "#subjects",
+        84,
+        "false"
+      ],
+      [
+        "#activities",
+        "#activities",
+        84,
+        "false"
+      ],
+      [
+        "#projects",
+        "#projects",
+        84,
+        "false"
+      ],
+      [
+        "#plans",
+        "#plans",
+        84,
+        "false"
+      ],
+      [
+        "#contact",
+        "#contact",
+        84,
+        "false"
+      ],
+      [
+        "#privacy",
+        "#privacy",
+        162,
+        "false"
+      ]
+    ]
+  },
+  "remembered": "kk",
+  "menu-next-focus": "<a class=\"btn btn-primary\" href=\"#projects\" data-i18n=\"intro.ctaProjects\">Жобаларды көру</a>",
+  "escape": {
+    "focus": "menu",
+    "expanded": "false"
+  },
+  "landscape": {
+    "x": 31,
+    "y": 419.828125,
+    "width": 605,
+    "height": 43.546875
+  },
+  "landscapeHeight": 375,
+  "no-script": {
+    "lang": "en",
+    "title": "David Sebelev — Information Systems Student | KBTU",
+    "heading": "Education",
+    "visibleSections": 0,
+    "menu": 0,
+    "motion": "smooth"
+  },
+  "app-error": {
+    "lang": "en",
+    "title": "David Sebelev — Information Systems Student | KBTU",
+    "heading": "Education",
+    "visibleSections": 0,
+    "menu": 0,
+    "motion": "smooth"
+  },
+  "dictionary-error": {
+    "lang": "kk",
+    "title": "David Sebelev — Information Systems Student | KBTU",
+    "heading": "Education",
+    "visibleSections": 0,
+    "menu": 0,
+    "motion": "smooth"
+  },
+  "blocked-storage": {
+    "lang": "kk",
+    "title": "Давид Себелев — «Ақпараттық жүйелер» студенті | ҚБТУ",
+    "heading": "Білім",
+    "visibleSections": 0,
+    "menu": 0,
+    "motion": "smooth"
+  },
+  "reduced-motion": {
+    "lang": "ru",
+    "title": "Давид Себелев — Студент «Информационные системы» | КБТУ",
+    "heading": "Образование",
+    "visibleSections": 8,
+    "menu": 0,
+    "motion": "auto"
+  },
+  "diagrams": {
+    "components.mmd": {
+      "viewBox": "0 0 1473.734375 585.2216796875",
+      "labels": 3815
+    },
+    "sequence-language-switch.mmd": {
+      "viewBox": "-50 -10 1329 891",
+      "labels": 3284
+    },
+    "sitemap.mmd": {
+      "viewBox": "0 0 1966.09375 326",
+      "labels": 3711
+    }
+  },
+  "history": {
+    "blobs": 42,
+    "patternMatches": {}
+  },
+  "csvCounts": {
+    "FR": 10,
+    "NFR": 6,
+    "US": 6,
+    "AC": 8
+  }
+}

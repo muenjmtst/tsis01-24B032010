@@ -1,0 +1,26 @@
+{
+  "firstTab": "skip-link",
+  "skipTarget": {
+    "hash": "#main-content",
+    "focus": ""
+  },
+  "contact": [
+    "https://github.com/muenjmtst",
+    false
+  ],
+  "ufc": [
+    "https://github.com/muenjmtst",
+    false
+  ],
+  "diabetes": [
+    "https://github.com/muenjmtst",
+    false
+  ],
+  "landscapeScrolled": {
+    "x": 31,
+    "y": 419.828125,
+    "width": 605,
+    "height": 43.546875
+  },
+  "cssMenuOverflow": "visible"
+}
