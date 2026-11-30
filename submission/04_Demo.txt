@@ -1,4 +1,4 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+URL: https://david-sebelev.infy.click/
+Commit: v1.0 (planned final tag)
+Test credentials: not required
+Known limitations: InfinityFree may require JavaScript on the first visit for its browser check. Diabetes Prediction has no public repository link.

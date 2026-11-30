@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
+  "student_id": "24B032010",
+  "full_name": "David Sebelev",
   "group": "Thurday 14.00-17.00",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "site_url": "https://david-sebelev.infy.click/",
+  "repo_url": "https://github.com/muenjmtst/tsis01-24B032010",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "Google Antigravity",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,8 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "InfinityFree may require JavaScript on the first visit for its browser check.",
+    "Diabetes Prediction has no public repository link."
+  ]
 }
