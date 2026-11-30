@@ -29,13 +29,14 @@ src/
 ## Navigation
 - Desktop: top bar with links to the section anchors.
 - Mobile: a menu button (`data-testid="menu"`) opens the same links; the language buttons stay visible in the header.
-- Skip link to `main` and visible focus styles for keyboard users.
+- At widths up to 75em the initialized header uses a scrollable disclosure. Opening it focuses the first link. Choosing a section focuses its target and follows the native fragment. Escape closes the disclosure and returns focus to the trigger.
+- When the application script is unavailable, the links wrap in the page flow and all sections remain readable in English. The skip link moves focus to `main`.
 
 ## Language switching
 - Three buttons with `data-testid="lang-kk"`, `lang-ru` and `lang-en` in the header, always visible.
 - `app.js` replaces text of elements with `data-i18n`, and `alt`, `aria-label`, `title` through `data-i18n-attr`; it also updates `document.title`, the meta description and `<html lang>`.
 - Initial language: saved choice, else browser language if it is kk, ru or en, else en.
-- Missing keys fall back to English and are listed in the testing notes, so untranslated text is found before launch.
+- Individual missing keys can fall back to the English dictionary. The regression check compares every referenced key against all three dictionaries. If the full dictionary script fails, the HTML remains English and the language controls remain disabled.
 
 ## Storage
 - `localStorage` stores only the chosen language code, wrapped in try/catch; the page works if storage is empty or blocked.
