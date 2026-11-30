@@ -143,9 +143,8 @@ window.TRANSLATIONS = {
     },
     contact: {
       heading: "Contact",
-      subtitle: "Public profile links without exposing private data",
-      // TODO: Author may add mailto: email or LinkedIn URL if desired
-      description: "You can reach me and view my code through my public GitHub profile.",
+      description: "For questions about my projects, send me an email.",
+      emailButton: "Send an email",
       githubButton: "GitHub Profile"
     },
     privacy: {
@@ -297,9 +296,8 @@ window.TRANSLATIONS = {
     },
     contact: {
       heading: "Контакты",
-      subtitle: "Публичный профиль без раскрытия личных данных",
-      // TODO: Author may add mailto: email or LinkedIn URL if desired
-      description: "Связаться со мной и посмотреть исходный код проектов можно через публичный профиль GitHub.",
+      description: "Если есть вопросы о моих проектах, напиши мне на почту.",
+      emailButton: "Написать письмо",
       githubButton: "Профиль GitHub"
     },
     privacy: {
@@ -519,10 +517,9 @@ window.TRANSLATIONS = {
       // TODO: review Kazakh translation
       heading: "Байланыс",
       // TODO: review Kazakh translation
-      subtitle: "Жеке деректерді жарияламайтын ашық профиль сілтемесі",
+      description: "Жобаларым туралы сұрақтарыңыз болса, маған хат жазыңыз.",
       // TODO: review Kazakh translation
-      description: "Менімен байланысу және жобаларымның кодын көру үшін ашық GitHub профиліме өте аласыз.",
-      // TODO: review Kazakh translation
+      emailButton: "Хат жазу",
       githubButton: "GitHub профилі"
     },
     privacy: {

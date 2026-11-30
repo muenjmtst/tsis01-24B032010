@@ -157,6 +157,7 @@ summary:hover { text-decoration: underline; text-underline-offset: .2em; }
 .subject-card .badge { flex-shrink: 0; margin: 0; }
 .chip-list { display: flex; gap: .3rem 1.3rem; flex-wrap: wrap; list-style: none; padding: 0; margin-top: .5rem; }
 .chip-list li { border-bottom: 1px solid var(--rule); }
+.contact-actions { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
 .contact-actions, .privacy-note { margin-top: 1rem; }
 .site-footer { padding-block: 1.5rem; color: var(--muted); font-size: .84rem; }
 .site-footer .container { border-top: 1px solid var(--rule); padding-top: 1.25rem; }

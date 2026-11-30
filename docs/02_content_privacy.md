@@ -17,7 +17,7 @@
 | Hobbies: music and guitar, gym, wrestling and MMA, marathon running, gaming | activities | author | author | TODO | TODO | TODO |
 | Achievements and extracurricular activities (none provided yet; add only what can be verified, e.g. real marathon results) | activities | TODO | author | TODO | TODO | TODO |
 | Future plans: continue studying machine learning and deep learning, with a focus on computer vision | plans | author | author | TODO | TODO | TODO |
-| Contact link (email or LinkedIn / GitHub) | contact | author decides | author | TODO | TODO | TODO |
+| Contact links (email and GitHub) | contact | author supplied the public email after the peer test | author | translated | translated | translated |
 | Privacy statement | privacy | written with AI, reviewed by author | author | TODO | TODO | TODO |
 | Photograph (optional) | intro | author's own photo, TODO | author | n/a | n/a | n/a (alt text needed) |
 | Icons, fonts, libraries, datasets | all | TODO list in LICENSES.md (e.g. Pima Indians Diabetes dataset is third-party) | TODO | n/a | n/a | n/a |
@@ -32,7 +32,7 @@ Every image, icon, font, library and dataset must be listed in `LICENSES.md` wit
 | Previous high school (Gymnasium No. 93, Karaganda, 2024) | public | Required by the assignment |
 | Subjects, skills, projects, languages | public | Only repositories that are safe to publish |
 | GitHub and LinkedIn profile links | public | |
-| Email address (from CV) | TODO author decides | Publishing it exposes it to spam and scrapers; alternative is a LinkedIn or GitHub contact link |
+| Portfolio contact email | public | The author supplied david.sebelev@gmail.com for this contact link |
 | Phone number (from CV) | omitted | Forbidden by the assignment; must not appear on the site or in the repository |
 | City (Almaty) | TODO author decides | City only, never a street address |
 | CV file itself (PDF) | omitted | It contains a phone number, so do not upload it to `src/` or the repository; link only a version without private data |
@@ -52,4 +52,4 @@ Every image, icon, font, library and dataset must be listed in `LICENSES.md` wit
 | Account security | GitHub or InfinityFree account takeover | Strong unique passwords, 2FA where available, no credentials in the repository |
 
 ## Contact method
-Author chooses: a `mailto:` link, or LinkedIn / GitHub profile links. No phone number, no address and no form that stores data.
+Visitors can email the author through a `mailto:` link or visit the public GitHub profile. No phone number, no address and no form that stores data.
