@@ -13,17 +13,16 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#intro">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span data-i18n="nav.brand">David Sebelev</span>
+      <a class="brand" href="#intro" data-i18n-attr="aria-label:nav.brand" aria-label="David Sebelev">
+        <img src="assets/avatar.svg" width="36" height="36" alt="DS monogram" data-i18n-attr="alt:intro.photoAlt">
       </a>
 
       <nav id="primary-nav" class="primary-nav" data-i18n-attr="aria-label:nav.landmark" aria-label="Primary navigation">
         <a href="#intro" data-i18n="nav.intro">Intro</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
         <a href="#education" data-i18n="nav.education">Education</a>
         <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
         <a href="#activities" data-i18n="nav.activities">Activities</a>
-        <a href="#projects" data-i18n="nav.projects">Projects</a>
         <a href="#plans" data-i18n="nav.plans">Plans</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
         <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
@@ -56,137 +55,171 @@
   </header>
 
   <main tabindex="-1" id="main-content" class="container">
-    <!-- 1. Intro -->
-    <section tabindex="-1" id="intro" class="section intro-section" data-section="intro">
-      <div class="intro-card">
-        <div class="intro-photo-wrap">
-          <!-- TODO: Replace avatar.svg with author's own photo if desired -->
-          <img
-            src="assets/avatar.svg"
-            width="220"
-            height="220"
-            alt="Geometric portrait illustration with initials DS for David Sebelev"
-            data-i18n-attr="alt:intro.photoAlt"
-          >
-        </div>
+    <section tabindex="-1" id="intro" class="intro-section" data-section="intro">
+      <p class="intro-eyebrow" data-i18n="intro.eyebrow">Information Systems · KBTU · Almaty</p>
+      <h1 class="intro-name" data-i18n="intro.name">David Sebelev</h1>
+      <div class="opening-columns">
         <div>
-          <p class="intro-eyebrow" data-i18n="intro.eyebrow">Information Systems · KBTU · Almaty</p>
-          <h1 class="intro-name" data-i18n="intro.name">David Sebelev</h1>
-          <p class="intro-headline" data-i18n="intro.headline">
-            B.Sc. Information Systems student interested in AI, machine learning, and computer vision.
-          </p>
-          <p class="intro-bio" data-i18n="intro.bio">
-            I am studying Information Systems at the School of Information Technology and Engineering (SITE) at KBTU and building practical projects in Python, data analysis, and machine learning.
-          </p>
+          <p class="intro-headline" data-i18n="intro.headline">B.Sc. Information Systems student interested in AI, machine learning, and computer vision.</p>
+          <p class="intro-bio" data-i18n="intro.bio">I am studying Information Systems at the School of Information Technology and Engineering (SITE) at KBTU and building practical projects in Python, data analysis, and machine learning.</p>
           <div class="intro-actions">
-            <a class="btn btn-primary" href="#projects" data-i18n="intro.ctaProjects">View Projects</a>
-            <a class="btn btn-secondary" href="#contact" data-i18n="intro.ctaContact">Contact</a>
+            <a href="#projects" data-i18n="intro.ctaProjects">View Projects</a>
+            <a href="#contact" data-i18n="intro.ctaContact">Contact</a>
           </div>
         </div>
+        <section tabindex="-1" id="projects" data-section="projects">
+          <h2 class="project-heading" data-i18n="projects.heading">Projects &amp; Skills</h2>
+          <div class="project-list">
+            <article class="project-card">
+              <h3 class="project-title">
+                <a class="project-link" href="https://github.com/muenjmtst/ufc-fight-predictor" target="_blank" rel="noopener">
+                  <span><span class="link-title" data-i18n="projects.items.ufc.title">UFC Fight Predictor</span> <span class="visually-hidden" data-i18n="projects.githubLinkText">View on GitHub</span></span>
+                  <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <details class="project-notes">
+                <summary class="project-stack" data-i18n="projects.items.ufc.stack">Python · scikit-learn · FastAPI · Docker</summary>
+                <span class="badge" data-i18n="projects.statusCompleted">Repository</span>
+                <p data-i18n="projects.items.ufc.description">Machine learning project built with Python, scikit-learn, FastAPI, and Docker.</p>
+              </details>
+            </article>
+            <article class="project-card">
+              <div class="project-line">
+                <h3 class="project-title" data-i18n="projects.items.diabetes.title">Diabetes Prediction</h3>
+                <button type="button" class="project-unavailable" disabled data-i18n="projects.linkUnavailable">Link unavailable</button>
+              </div>
+              <details class="project-notes">
+                <summary class="project-stack" data-i18n="projects.items.diabetes.stack">Python · EDA Lead · Pima Indians Diabetes Dataset</summary>
+                <span class="badge" data-i18n="projects.statusTeam">Team Project</span>
+                <p data-i18n="projects.items.diabetes.description">Introduction to Machine Learning team project using the Pima Indians Diabetes dataset (third-party data). Role: EDA Lead.</p>
+              </details>
+            </article>
+            <article class="project-card">
+              <h3 class="project-title">
+                <a class="project-link" href="https://github.com/muenjmtst/business-location-ai" target="_blank" rel="noopener">
+                  <span><span class="link-title" data-i18n="projects.items.businessLocation.title">Business Location AI</span> <span class="visually-hidden" data-i18n="projects.githubLinkText">View on GitHub</span></span>
+                  <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <details class="project-notes">
+                <summary class="project-stack" data-i18n="projects.items.businessLocation.stack">Python · GeoPandas</summary>
+                <span class="badge" data-i18n="projects.statusInProgress">In Progress</span>
+                <p data-i18n="projects.items.businessLocation.description">Geospatial analysis project currently in progress using Python and GeoPandas.</p>
+              </details>
+            </article>
+          </div>
+          <details class="skills-box">
+            <summary data-i18n="projects.skillsTitle">Technical Skills</summary>
+            <p class="section-subtitle" data-i18n="projects.subtitle">Technical stack and selected work</p>
+            <div class="skills-grid">
+              <div>
+                <p class="skill-group-label" data-i18n="projects.skillGroups.languagesLabel">Programming &amp; Query Languages</p>
+                <p class="skill-group-value" data-i18n="projects.skillGroups.languagesValue">Python, C++, Java, SQL</p>
+              </div>
+              <div>
+                <p class="skill-group-label" data-i18n="projects.skillGroups.librariesLabel">Libraries &amp; Frameworks</p>
+                <p class="skill-group-value" data-i18n="projects.skillGroups.librariesValue">NumPy, pandas, scikit-learn, Matplotlib, GeoPandas, Django, Django REST Framework, FastAPI</p>
+              </div>
+              <div>
+                <p class="skill-group-label" data-i18n="projects.skillGroups.toolsLabel">Tools</p>
+                <p class="skill-group-value" data-i18n="projects.skillGroups.toolsValue">Git, Jupyter Notebook, Postman, Docker</p>
+              </div>
+            </div>
+          </details>
+        </section>
       </div>
     </section>
 
-    <!-- 2. Education -->
-    <section tabindex="-1" id="education" class="section" data-section="education">
+    <section tabindex="-1" id="education" class="section chapter" data-section="education">
       <div class="section-header">
         <h2 class="section-title" data-i18n="education.heading">Education</h2>
         <p class="section-subtitle" data-i18n="education.subtitle">Academic background</p>
       </div>
       <div class="grid-2">
-        <article class="card card-accent-indigo">
+        <article>
           <h3 class="card-title" data-i18n="education.universityName">Kazakh-British Technical University (KBTU)</h3>
           <p class="card-meta" data-i18n="education.universityFaculty">School of Information Technology and Engineering (SITE)</p>
           <p class="card-meta" data-i18n="education.universityDegree">B.Sc. in Information Systems</p>
           <span class="badge" data-i18n="education.universityPeriod">2024 – 2028 (expected)</span>
         </article>
-        <article class="card card-accent-teal">
+        <article>
           <h3 class="card-title" data-i18n="education.schoolName">Gymnasium No. 93</h3>
           <p class="card-meta" data-i18n="education.schoolLocation">Karaganda</p>
-          <span class="badge badge-muted" data-i18n="education.schoolPeriod">Graduated 2024</span>
+          <span class="badge" data-i18n="education.schoolPeriod">Graduated 2024</span>
         </article>
       </div>
     </section>
 
-    <!-- 3. Subjects -->
-    <section tabindex="-1" id="subjects" class="section" data-section="subjects">
+    <section tabindex="-1" id="subjects" class="section chapter" data-section="subjects">
       <div class="section-header">
         <h2 class="section-title" data-i18n="subjects.heading">Subjects</h2>
         <p class="section-subtitle" data-i18n="subjects.subtitle">Completed coursework and core areas of study</p>
       </div>
       <div class="grid-3">
-        <article class="card subject-card">
+        <article class="subject-card">
           <h3 class="card-title" data-i18n="subjects.items.ml.title">Machine Learning</h3>
           <span class="badge" data-i18n="subjects.items.ml.tag">Core</span>
         </article>
-        <article class="card subject-card">
+        <article class="subject-card">
           <h3 class="card-title" data-i18n="subjects.items.ads.title">Algorithms and Data Structures</h3>
           <span class="badge" data-i18n="subjects.items.ads.tag">C++</span>
         </article>
-        <article class="card subject-card">
+        <article class="subject-card">
           <h3 class="card-title" data-i18n="subjects.items.oop.title">Object-Oriented Programming</h3>
           <span class="badge" data-i18n="subjects.items.oop.tag">Java</span>
         </article>
-        <article class="card subject-card">
+        <article class="subject-card">
           <h3 class="card-title" data-i18n="subjects.items.linalg.title">Linear Algebra</h3>
-          <span class="badge badge-muted" data-i18n="subjects.items.linalg.tag">Math</span>
+          <span class="badge" data-i18n="subjects.items.linalg.tag">Math</span>
         </article>
-        <article class="card subject-card">
+        <article class="subject-card">
           <h3 class="card-title" data-i18n="subjects.items.calculus.title">Calculus</h3>
-          <span class="badge badge-muted" data-i18n="subjects.items.calculus.tag">Math</span>
+          <span class="badge" data-i18n="subjects.items.calculus.tag">Math</span>
         </article>
-        <article class="card subject-card">
+        <article class="subject-card">
           <h3 class="card-title" data-i18n="subjects.items.stats.title">Statistics</h3>
-          <span class="badge badge-muted" data-i18n="subjects.items.stats.tag">Math</span>
+          <span class="badge" data-i18n="subjects.items.stats.tag">Math</span>
         </article>
       </div>
     </section>
 
-    <!-- 4. Activities -->
-    <section tabindex="-1" id="activities" class="section" data-section="activities">
+    <section tabindex="-1" id="activities" class="section chapter" data-section="activities">
       <div class="section-header">
         <h2 class="section-title" data-i18n="activities.heading">Activities &amp; Languages</h2>
         <p class="section-subtitle" data-i18n="activities.subtitle">Languages spoken and personal interests</p>
       </div>
       <div class="grid-2">
-        <article class="card card-accent-yellow">
+        <article>
           <h3 class="card-title" data-i18n="activities.languagesTitle">Languages</h3>
           <ul class="chip-list">
-            <li class="chip">
-              <span class="chip-dot dot-indigo" aria-hidden="true"></span>
+            <li>
               <span data-i18n="activities.languagesList.ru">Russian</span>
             </li>
-            <li class="chip">
-              <span class="chip-dot dot-teal" aria-hidden="true"></span>
+            <li>
               <span data-i18n="activities.languagesList.kk">Kazakh</span>
             </li>
-            <li class="chip">
-              <span class="chip-dot dot-yellow" aria-hidden="true"></span>
+            <li>
               <span data-i18n="activities.languagesList.en">English</span>
             </li>
           </ul>
         </article>
 
-        <article class="card card-accent-coral">
+        <article>
           <h3 class="card-title" data-i18n="activities.hobbiesTitle">Hobbies &amp; Interests</h3>
           <ul class="chip-list">
-            <li class="chip">
-              <span class="chip-dot dot-coral" aria-hidden="true"></span>
+            <li>
               <span data-i18n="activities.hobbies.music">Music &amp; Guitar</span>
             </li>
-            <li class="chip">
-              <span class="chip-dot dot-teal" aria-hidden="true"></span>
+            <li>
               <span data-i18n="activities.hobbies.gym">Gym</span>
             </li>
-            <li class="chip">
-              <span class="chip-dot dot-indigo" aria-hidden="true"></span>
+            <li>
               <span data-i18n="activities.hobbies.wrestling">Wrestling &amp; MMA</span>
             </li>
-            <li class="chip">
-              <span class="chip-dot dot-yellow" aria-hidden="true"></span>
+            <li>
               <span data-i18n="activities.hobbies.marathon">Marathon Running</span>
             </li>
-            <li class="chip">
-              <span class="chip-dot dot-coral" aria-hidden="true"></span>
+            <li>
               <span data-i18n="activities.hobbies.gaming">Gaming</span>
             </li>
           </ul>
@@ -194,107 +227,29 @@
       </div>
     </section>
 
-    <!-- 5. Projects -->
-    <section tabindex="-1" id="projects" class="section" data-section="projects">
-      <div class="section-header">
-        <h2 class="section-title" data-i18n="projects.heading">Projects &amp; Skills</h2>
-        <p class="section-subtitle" data-i18n="projects.subtitle">Technical stack and selected work</p>
-      </div>
-
-      <article class="card skills-box">
-        <h3 class="card-title" data-i18n="projects.skillsTitle">Technical Skills</h3>
-        <div class="skills-grid">
-          <div>
-            <p class="skill-group-label" data-i18n="projects.skillGroups.languagesLabel">Programming &amp; Query Languages</p>
-            <p class="skill-group-value" data-i18n="projects.skillGroups.languagesValue">Python, C++, Java, SQL</p>
-          </div>
-          <div>
-            <p class="skill-group-label" data-i18n="projects.skillGroups.librariesLabel">Libraries &amp; Frameworks</p>
-            <p class="skill-group-value" data-i18n="projects.skillGroups.librariesValue">NumPy, pandas, scikit-learn, Matplotlib, GeoPandas, Django, Django REST Framework, FastAPI</p>
-          </div>
-          <div>
-            <p class="skill-group-label" data-i18n="projects.skillGroups.toolsLabel">Tools</p>
-            <p class="skill-group-value" data-i18n="projects.skillGroups.toolsValue">Git, Jupyter Notebook, Postman, Docker</p>
-          </div>
-        </div>
-      </article>
-
-      <div class="grid-3">
-        <article class="card project-card card-accent-indigo">
-          <div>
-            <div class="project-top">
-              <span class="badge" data-i18n="projects.statusCompleted">Repository</span>
-            </div>
-            <h3 class="card-title" data-i18n="projects.items.ufc.title">UFC Fight Predictor</h3>
-            <p class="card-meta" data-i18n="projects.items.ufc.description">
-              Machine learning project built with Python, scikit-learn, FastAPI, and Docker.
-            </p>
-            <p class="project-stack" data-i18n="projects.items.ufc.stack">Python · scikit-learn · FastAPI · Docker</p>
-          </div>
-          <a class="project-link" href="https://github.com/muenjmtst/ufc-fight-predictor" target="_blank" rel="noopener">
-            <span data-i18n="projects.githubLinkText">View on GitHub</span>
-            <span aria-hidden="true">&rarr;</span>
-          </a>
-        </article>
-
-        <article class="card project-card card-accent-teal">
-          <div>
-            <div class="project-top">
-              <span class="badge" data-i18n="projects.statusTeam">Team Project</span>
-            </div>
-            <h3 class="card-title" data-i18n="projects.items.diabetes.title">Diabetes Prediction</h3>
-            <p class="card-meta" data-i18n="projects.items.diabetes.description">
-              Introduction to Machine Learning team project using the Pima Indians Diabetes dataset (third-party data). Role: EDA Lead.
-            </p>
-            <p class="project-stack" data-i18n="projects.items.diabetes.stack">Python · EDA Lead · Pima Indians Diabetes Dataset</p>
-          </div>
-          <button type="button" class="btn project-unavailable" disabled data-i18n="projects.linkUnavailable">Link unavailable</button>
-        </article>
-
-        <article class="card project-card card-accent-yellow">
-          <div>
-            <div class="project-top">
-              <span class="badge badge-muted" data-i18n="projects.statusInProgress">In Progress</span>
-            </div>
-            <h3 class="card-title" data-i18n="projects.items.businessLocation.title">Business Location AI</h3>
-            <p class="card-meta" data-i18n="projects.items.businessLocation.description">
-              Geospatial analysis project currently in progress using Python and GeoPandas.
-            </p>
-            <p class="project-stack" data-i18n="projects.items.businessLocation.stack">Python · GeoPandas</p>
-          </div>
-          <a class="project-link" href="https://github.com/muenjmtst/business-location-ai" target="_blank" rel="noopener">
-            <span data-i18n="projects.githubLinkText">View on GitHub</span>
-            <span aria-hidden="true">&rarr;</span>
-          </a>
-        </article>
-      </div>
-    </section>
-
-    <!-- 6. Plans -->
-    <section tabindex="-1" id="plans" class="section" data-section="plans">
+    <section tabindex="-1" id="plans" class="section chapter" data-section="plans">
       <div class="section-header">
         <h2 class="section-title" data-i18n="plans.heading">Future Plans</h2>
         <p class="section-subtitle" data-i18n="plans.subtitle">Study and technical direction</p>
       </div>
-      <article class="card card-accent-indigo">
+      <article>
         <p class="info-card-text" data-i18n="plans.text">
           Continue studying machine learning and deep learning, with a focus on computer vision.
         </p>
       </article>
     </section>
 
-    <!-- 7. Contact -->
-    <section tabindex="-1" id="contact" class="section" data-section="contact">
+    <section tabindex="-1" id="contact" class="section chapter" data-section="contact">
       <div class="section-header">
         <h2 class="section-title" data-i18n="contact.heading">Contact</h2>
         <p class="section-subtitle" data-i18n="contact.subtitle">Public profile links without exposing private data</p>
       </div>
-      <article class="card card-accent-teal">
+      <article>
         <p class="info-card-text" data-i18n="contact.description">
           You can reach me and view my code through my public GitHub profile.
         </p>
         <div class="contact-actions">
-          <a class="btn btn-primary" href="https://github.com/muenjmtst" target="_blank" rel="noopener" data-i18n="contact.githubButton">
+          <a href="https://github.com/muenjmtst" target="_blank" rel="noopener" data-i18n="contact.githubButton">
             GitHub Profile
           </a>
           <!-- TODO: Author may add a mailto: link or LinkedIn HTTPS link here if desired -->
@@ -302,13 +257,12 @@
       </article>
     </section>
 
-    <!-- 8. Privacy -->
-    <section tabindex="-1" id="privacy" class="section" data-section="privacy">
+    <section tabindex="-1" id="privacy" class="section chapter" data-section="privacy">
       <div class="section-header">
         <h2 class="section-title" data-i18n="privacy.heading">Privacy &amp; Attribution</h2>
         <p class="section-subtitle" data-i18n="privacy.subtitle">Data minimization and transparency</p>
       </div>
-      <article class="card">
+      <article>
         <p class="info-card-text" data-i18n="privacy.statement">
           This is a static personal website with no backend, no cookies, no analytics trackers, and no forms that store user data. Browser localStorage is used solely to remember your chosen language (kk, ru, or en), and the site works normally if storage is disabled. No phone number, home address, student ID, grades, or private documents are published here.
         </p>

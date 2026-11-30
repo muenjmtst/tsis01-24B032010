@@ -39,8 +39,7 @@ window.TRANSLATIONS = {
       bio: "I am studying Information Systems at the School of Information Technology and Engineering (SITE) at KBTU and building practical projects in Python, data analysis, and machine learning.",
       ctaProjects: "View Projects",
       ctaContact: "Contact",
-      // TODO: Replace avatar.svg with author's own photo if desired and update alt text
-      photoAlt: "Geometric portrait illustration with initials DS for David Sebelev"
+      photoAlt: "DS monogram"
     },
     education: {
       heading: "Education",
@@ -194,8 +193,7 @@ window.TRANSLATIONS = {
       bio: "Учусь по программе «Информационные системы» в Школе информационных технологий и инженерии (SITE) КБТУ и развиваю практические проекты на Python, в области анализа данных и машинного обучения.",
       ctaProjects: "Смотреть проекты",
       ctaContact: "Связаться",
-      // TODO: Replace avatar.svg with author's own photo if desired and update alt text
-      photoAlt: "Геометрическая иллюстрация-портрет с инициалами DS для Давида Себелева"
+      photoAlt: "Монограмма DS"
     },
     education: {
       heading: "Образование",
@@ -368,7 +366,7 @@ window.TRANSLATIONS = {
       // TODO: review Kazakh translation
       ctaContact: "Байланысу",
       // TODO: review Kazakh translation
-      photoAlt: "Давид Себелевтің DS бастапқы әріптері бар геометриялық иллюстрациясы"
+      photoAlt: "DS монограммасы"
     },
     education: {
       // TODO: review Kazakh translation
