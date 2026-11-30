@@ -1,0 +1,1040 @@
+{
+  "browser": "159.0.8154.6",
+  "layout": [
+    {
+      "lang": "kk",
+      "width": 320,
+      "scrollWidth": 320,
+      "clipped": []
+    },
+    {
+      "lang": "ru",
+      "width": 320,
+      "scrollWidth": 320,
+      "clipped": []
+    },
+    {
+      "lang": "en",
+      "width": 320,
+      "scrollWidth": 320,
+      "clipped": []
+    },
+    {
+      "lang": "kk",
+      "width": 375,
+      "scrollWidth": 375,
+      "clipped": []
+    },
+    {
+      "lang": "ru",
+      "width": 375,
+      "scrollWidth": 375,
+      "clipped": []
+    },
+    {
+      "lang": "en",
+      "width": 375,
+      "scrollWidth": 375,
+      "clipped": []
+    },
+    {
+      "lang": "kk",
+      "width": 667,
+      "scrollWidth": 667,
+      "clipped": []
+    },
+    {
+      "lang": "ru",
+      "width": 667,
+      "scrollWidth": 667,
+      "clipped": []
+    },
+    {
+      "lang": "en",
+      "width": 667,
+      "scrollWidth": 667,
+      "clipped": []
+    },
+    {
+      "lang": "kk",
+      "width": 768,
+      "scrollWidth": 768,
+      "clipped": []
+    },
+    {
+      "lang": "ru",
+      "width": 768,
+      "scrollWidth": 768,
+      "clipped": []
+    },
+    {
+      "lang": "en",
+      "width": 768,
+      "scrollWidth": 768,
+      "clipped": []
+    },
+    {
+      "lang": "kk",
+      "width": 960,
+      "scrollWidth": 960,
+      "clipped": []
+    },
+    {
+      "lang": "ru",
+      "width": 960,
+      "scrollWidth": 960,
+      "clipped": []
+    },
+    {
+      "lang": "en",
+      "width": 960,
+      "scrollWidth": 960,
+      "clipped": []
+    },
+    {
+      "lang": "kk",
+      "width": 961,
+      "scrollWidth": 961,
+      "clipped": []
+    },
+    {
+      "lang": "ru",
+      "width": 961,
+      "scrollWidth": 961,
+      "clipped": []
+    },
+    {
+      "lang": "en",
+      "width": 961,
+      "scrollWidth": 961,
+      "clipped": []
+    },
+    {
+      "lang": "kk",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "clipped": []
+    },
+    {
+      "lang": "ru",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "clipped": []
+    },
+    {
+      "lang": "en",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "clipped": []
+    },
+    {
+      "lang": "kk",
+      "width": 1100,
+      "scrollWidth": 1100,
+      "clipped": []
+    },
+    {
+      "lang": "ru",
+      "width": 1100,
+      "scrollWidth": 1100,
+      "clipped": []
+    },
+    {
+      "lang": "en",
+      "width": 1100,
+      "scrollWidth": 1100,
+      "clipped": []
+    },
+    {
+      "lang": "kk",
+      "width": 1200,
+      "scrollWidth": 1200,
+      "clipped": []
+    },
+    {
+      "lang": "ru",
+      "width": 1200,
+      "scrollWidth": 1200,
+      "clipped": []
+    },
+    {
+      "lang": "en",
+      "width": 1200,
+      "scrollWidth": 1200,
+      "clipped": []
+    },
+    {
+      "lang": "kk",
+      "width": 1201,
+      "scrollWidth": 1201,
+      "clipped": []
+    },
+    {
+      "lang": "ru",
+      "width": 1201,
+      "scrollWidth": 1201,
+      "clipped": []
+    },
+    {
+      "lang": "en",
+      "width": 1201,
+      "scrollWidth": 1201,
+      "clipped": []
+    },
+    {
+      "lang": "kk",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "clipped": []
+    },
+    {
+      "lang": "ru",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "clipped": []
+    },
+    {
+      "lang": "en",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "clipped": []
+    },
+    {
+      "lang": "kk",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "clipped": []
+    },
+    {
+      "lang": "ru",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "clipped": []
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "clipped": []
+    }
+  ],
+  "translations": {
+    "kk": {
+      "mismatches": [],
+      "metadata": true,
+      "alt": "Давид Себелевтің DS бастапқы әріптері бар геометриялық иллюстрациясы",
+      "pressed": [
+        "KK"
+      ],
+      "charset": "UTF-8",
+      "tag": "Негізгі",
+      "landmark": "Негізгі навигация",
+      "sections": [
+        "intro",
+        "education",
+        "subjects",
+        "activities",
+        "projects",
+        "plans",
+        "contact",
+        "privacy"
+      ]
+    },
+    "ru": {
+      "mismatches": [],
+      "metadata": true,
+      "alt": "Геометрическая иллюстрация-портрет с инициалами DS для Давида Себелева",
+      "pressed": [
+        "RU"
+      ],
+      "charset": "UTF-8",
+      "tag": "Базовый",
+      "landmark": "Основная навигация",
+      "sections": [
+        "intro",
+        "education",
+        "subjects",
+        "activities",
+        "projects",
+        "plans",
+        "contact",
+        "privacy"
+      ]
+    },
+    "en": {
+      "mismatches": [],
+      "metadata": true,
+      "alt": "Geometric portrait illustration with initials DS for David Sebelev",
+      "pressed": [
+        "EN"
+      ],
+      "charset": "UTF-8",
+      "tag": "Core",
+      "landmark": "Primary navigation",
+      "sections": [
+        "intro",
+        "education",
+        "subjects",
+        "activities",
+        "projects",
+        "plans",
+        "contact",
+        "privacy"
+      ]
+    }
+  },
+  "anchorClicks": [
+    [
+      375,
+      812,
+      "kk",
+      "intro",
+      69
+    ],
+    [
+      375,
+      812,
+      "kk",
+      "education",
+      84
+    ],
+    [
+      375,
+      812,
+      "kk",
+      "subjects",
+      84
+    ],
+    [
+      375,
+      812,
+      "kk",
+      "activities",
+      84
+    ],
+    [
+      375,
+      812,
+      "kk",
+      "projects",
+      84
+    ],
+    [
+      375,
+      812,
+      "kk",
+      "plans",
+      84
+    ],
+    [
+      375,
+      812,
+      "kk",
+      "contact",
+      84
+    ],
+    [
+      375,
+      812,
+      "kk",
+      "privacy",
+      84
+    ],
+    [
+      375,
+      812,
+      "ru",
+      "intro",
+      69
+    ],
+    [
+      375,
+      812,
+      "ru",
+      "education",
+      84
+    ],
+    [
+      375,
+      812,
+      "ru",
+      "subjects",
+      84
+    ],
+    [
+      375,
+      812,
+      "ru",
+      "activities",
+      84
+    ],
+    [
+      375,
+      812,
+      "ru",
+      "projects",
+      84
+    ],
+    [
+      375,
+      812,
+      "ru",
+      "plans",
+      84
+    ],
+    [
+      375,
+      812,
+      "ru",
+      "contact",
+      84
+    ],
+    [
+      375,
+      812,
+      "ru",
+      "privacy",
+      84
+    ],
+    [
+      375,
+      812,
+      "en",
+      "intro",
+      69
+    ],
+    [
+      375,
+      812,
+      "en",
+      "education",
+      84
+    ],
+    [
+      375,
+      812,
+      "en",
+      "subjects",
+      84
+    ],
+    [
+      375,
+      812,
+      "en",
+      "activities",
+      84
+    ],
+    [
+      375,
+      812,
+      "en",
+      "projects",
+      84
+    ],
+    [
+      375,
+      812,
+      "en",
+      "plans",
+      84
+    ],
+    [
+      375,
+      812,
+      "en",
+      "contact",
+      84
+    ],
+    [
+      375,
+      812,
+      "en",
+      "privacy",
+      162
+    ],
+    [
+      667,
+      375,
+      "kk",
+      "intro",
+      69
+    ],
+    [
+      667,
+      375,
+      "kk",
+      "education",
+      84
+    ],
+    [
+      667,
+      375,
+      "kk",
+      "subjects",
+      84
+    ],
+    [
+      667,
+      375,
+      "kk",
+      "activities",
+      84
+    ],
+    [
+      667,
+      375,
+      "kk",
+      "projects",
+      84
+    ],
+    [
+      667,
+      375,
+      "kk",
+      "plans",
+      84
+    ],
+    [
+      667,
+      375,
+      "kk",
+      "contact",
+      84
+    ],
+    [
+      667,
+      375,
+      "kk",
+      "privacy",
+      84
+    ],
+    [
+      667,
+      375,
+      "ru",
+      "intro",
+      69
+    ],
+    [
+      667,
+      375,
+      "ru",
+      "education",
+      84
+    ],
+    [
+      667,
+      375,
+      "ru",
+      "subjects",
+      84
+    ],
+    [
+      667,
+      375,
+      "ru",
+      "activities",
+      84
+    ],
+    [
+      667,
+      375,
+      "ru",
+      "projects",
+      84
+    ],
+    [
+      667,
+      375,
+      "ru",
+      "plans",
+      84
+    ],
+    [
+      667,
+      375,
+      "ru",
+      "contact",
+      84
+    ],
+    [
+      667,
+      375,
+      "ru",
+      "privacy",
+      84
+    ],
+    [
+      667,
+      375,
+      "en",
+      "intro",
+      69
+    ],
+    [
+      667,
+      375,
+      "en",
+      "education",
+      84
+    ],
+    [
+      667,
+      375,
+      "en",
+      "subjects",
+      84
+    ],
+    [
+      667,
+      375,
+      "en",
+      "activities",
+      84
+    ],
+    [
+      667,
+      375,
+      "en",
+      "projects",
+      84
+    ],
+    [
+      667,
+      375,
+      "en",
+      "plans",
+      84
+    ],
+    [
+      667,
+      375,
+      "en",
+      "contact",
+      84
+    ],
+    [
+      667,
+      375,
+      "en",
+      "privacy",
+      84
+    ],
+    [
+      1024,
+      768,
+      "kk",
+      "intro",
+      69
+    ],
+    [
+      1024,
+      768,
+      "kk",
+      "education",
+      84
+    ],
+    [
+      1024,
+      768,
+      "kk",
+      "subjects",
+      84
+    ],
+    [
+      1024,
+      768,
+      "kk",
+      "activities",
+      84
+    ],
+    [
+      1024,
+      768,
+      "kk",
+      "projects",
+      84
+    ],
+    [
+      1024,
+      768,
+      "kk",
+      "plans",
+      84
+    ],
+    [
+      1024,
+      768,
+      "kk",
+      "contact",
+      84
+    ],
+    [
+      1024,
+      768,
+      "kk",
+      "privacy",
+      266
+    ],
+    [
+      1024,
+      768,
+      "ru",
+      "intro",
+      69
+    ],
+    [
+      1024,
+      768,
+      "ru",
+      "education",
+      84
+    ],
+    [
+      1024,
+      768,
+      "ru",
+      "subjects",
+      84
+    ],
+    [
+      1024,
+      768,
+      "ru",
+      "activities",
+      84
+    ],
+    [
+      1024,
+      768,
+      "ru",
+      "projects",
+      84
+    ],
+    [
+      1024,
+      768,
+      "ru",
+      "plans",
+      84
+    ],
+    [
+      1024,
+      768,
+      "ru",
+      "contact",
+      84
+    ],
+    [
+      1024,
+      768,
+      "ru",
+      "privacy",
+      289
+    ],
+    [
+      1024,
+      768,
+      "en",
+      "intro",
+      69
+    ],
+    [
+      1024,
+      768,
+      "en",
+      "education",
+      84
+    ],
+    [
+      1024,
+      768,
+      "en",
+      "subjects",
+      84
+    ],
+    [
+      1024,
+      768,
+      "en",
+      "activities",
+      84
+    ],
+    [
+      1024,
+      768,
+      "en",
+      "projects",
+      84
+    ],
+    [
+      1024,
+      768,
+      "en",
+      "plans",
+      84
+    ],
+    [
+      1024,
+      768,
+      "en",
+      "contact",
+      84
+    ],
+    [
+      1024,
+      768,
+      "en",
+      "privacy",
+      314
+    ],
+    [
+      1440,
+      900,
+      "kk",
+      "intro",
+      69
+    ],
+    [
+      1440,
+      900,
+      "kk",
+      "education",
+      84
+    ],
+    [
+      1440,
+      900,
+      "kk",
+      "subjects",
+      84
+    ],
+    [
+      1440,
+      900,
+      "kk",
+      "activities",
+      84
+    ],
+    [
+      1440,
+      900,
+      "kk",
+      "projects",
+      84
+    ],
+    [
+      1440,
+      900,
+      "kk",
+      "plans",
+      84
+    ],
+    [
+      1440,
+      900,
+      "kk",
+      "contact",
+      84
+    ],
+    [
+      1440,
+      900,
+      "kk",
+      "privacy",
+      393
+    ],
+    [
+      1440,
+      900,
+      "ru",
+      "intro",
+      69
+    ],
+    [
+      1440,
+      900,
+      "ru",
+      "education",
+      84
+    ],
+    [
+      1440,
+      900,
+      "ru",
+      "subjects",
+      84
+    ],
+    [
+      1440,
+      900,
+      "ru",
+      "activities",
+      84
+    ],
+    [
+      1440,
+      900,
+      "ru",
+      "projects",
+      84
+    ],
+    [
+      1440,
+      900,
+      "ru",
+      "plans",
+      84
+    ],
+    [
+      1440,
+      900,
+      "ru",
+      "contact",
+      97
+    ],
+    [
+      1440,
+      900,
+      "ru",
+      "privacy",
+      416
+    ],
+    [
+      1440,
+      900,
+      "en",
+      "intro",
+      69
+    ],
+    [
+      1440,
+      900,
+      "en",
+      "education",
+      84
+    ],
+    [
+      1440,
+      900,
+      "en",
+      "subjects",
+      84
+    ],
+    [
+      1440,
+      900,
+      "en",
+      "activities",
+      84
+    ],
+    [
+      1440,
+      900,
+      "en",
+      "projects",
+      84
+    ],
+    [
+      1440,
+      900,
+      "en",
+      "plans",
+      84
+    ],
+    [
+      1440,
+      900,
+      "en",
+      "contact",
+      122
+    ],
+    [
+      1440,
+      900,
+      "en",
+      "privacy",
+      441
+    ]
+  ],
+  "keyboard": {
+    "firstFocus": "#intro",
+    "lastFocus": "#privacy",
+    "lastLinkBottom": 356.375,
+    "panelScrollTop": 107,
+    "targetFocus": "#privacy",
+    "escape": "menu",
+    "resize": "closed"
+  },
+  "persistence": "kk after reload",
+  "diabetes": {
+    "urls": 0,
+    "disabled": true,
+    "checkedLanguages": [
+      "kk",
+      "ru",
+      "en"
+    ]
+  },
+  "external": [
+    {
+      "destination": "https://github.com/muenjmtst/ufc-fight-predictor",
+      "status": 200,
+      "opener": null
+    },
+    {
+      "destination": "https://github.com/muenjmtst/business-location-ai",
+      "status": 200,
+      "opener": null
+    },
+    {
+      "destination": "https://github.com/muenjmtst",
+      "status": 200,
+      "opener": null
+    }
+  ],
+  "assets": {
+    "/": 200,
+    "css/styles.css": 304,
+    "assets/avatar.svg": 200,
+    "js/translations.js": 200,
+    "js/app.js": 200
+  },
+  "normalPageErrors": [],
+  "no-script": {
+    "lang": "en",
+    "visible": 8,
+    "hash": "#projects",
+    "motion": "smooth"
+  },
+  "app-blocked": {
+    "lang": "en",
+    "visible": 8,
+    "hash": "#projects",
+    "motion": "smooth"
+  },
+  "dictionary-blocked": {
+    "lang": "en",
+    "visible": 8,
+    "hash": "#projects",
+    "motion": "smooth"
+  },
+  "storage-blocked": {
+    "lang": "kk",
+    "visible": 8,
+    "hash": "",
+    "motion": "smooth"
+  },
+  "no-observer": {
+    "lang": "ru",
+    "visible": 8,
+    "hash": "",
+    "motion": "smooth"
+  },
+  "reduce-motion": {
+    "lang": "ru",
+    "visible": 8,
+    "hash": "",
+    "motion": "auto"
+  }
+}

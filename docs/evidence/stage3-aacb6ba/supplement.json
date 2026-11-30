@@ -1,0 +1,39 @@
+{
+  "menuSwipeDistance": 107,
+  "lastLinkBottom": 356.375,
+  "tapDestination": "#privacy",
+  "pageScrollBefore": 0,
+  "pageScrollAfter": 150,
+  "content": {
+    "kk": [
+      "Қазақстан-Британ техникалық университеті (ҚБТУ)",
+      "Бакалавриат, «Ақпараттық жүйелер»",
+      "№ 93 гимназия",
+      "Компьютерлік көруге баса назар аудара отырып, машиналық оқыту мен терең оқытуды оқуды жалғастыру."
+    ],
+    "ru": [
+      "Казахстанско-Британский технический университет (КБТУ)",
+      "Бакалавриат, «Информационные системы»",
+      "Гимназия № 93",
+      "Продолжать изучать машинное обучение и глубокое обучение с фокусом на компьютерное зрение."
+    ],
+    "en": [
+      "Kazakh-British Technical University (KBTU)",
+      "B.Sc. in Information Systems",
+      "Gymnasium No. 93",
+      "Continue studying machine learning and deep learning, with a focus on computer vision."
+    ]
+  },
+  "missing": {
+    "en": [],
+    "ru": [],
+    "kk": []
+  },
+  "fixtureMissing": {
+    "en": [],
+    "ru": [],
+    "kk": [
+      "nav.landmark"
+    ]
+  }
+}
