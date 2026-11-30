@@ -1,0 +1,43 @@
+{
+  "site": "https://david-sebelev.infy.click/",
+  "browser": "159.0.8154.6",
+  "sha256": {
+    "index.html": "24d9ca9560a5ade31184de5ed714ccaa301d4cd577f61ee84fe750fd0ce0e30c",
+    "assets/avatar.svg": "05386ca946e39e417d287cefa840f94f86f5fce23a05e1bf1dfc1cb1e60f0a55",
+    "css/styles.css": "d687df8c91f02350059389d9e2b0c2285301afdf6829d09909c5c616589d3f3c",
+    "js/app.js": "3bf892a1b06e64da24d80fedf4ad2bafe40d4d1916f2284e9f15f76a08447ba5",
+    "js/translations.js": "f7d90d6ca3b2dea973282f500d867ac45622e22f5b91d68e530691dc8179429d"
+  },
+  "viewport_language": [
+    [
+      1280,
+      "kk",
+      "Давид Себелев — «Ақпараттық жүйелер» студенті | ҚБТУ"
+    ],
+    [
+      1280,
+      "ru",
+      "Давид Себелев — Студент «Информационные системы» | КБТУ"
+    ],
+    [
+      1280,
+      "en",
+      "David Sebelev — Information Systems Student | KBTU"
+    ],
+    [
+      375,
+      "kk",
+      "Давид Себелев — «Ақпараттық жүйелер» студенті | ҚБТУ"
+    ],
+    [
+      375,
+      "ru",
+      "Давид Себелев — Студент «Информационные системы» | КБТУ"
+    ],
+    [
+      375,
+      "en",
+      "David Sebelev — Information Systems Student | KBTU"
+    ]
+  ]
+}

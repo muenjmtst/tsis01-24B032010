@@ -28,4 +28,4 @@ Open [the local preview](http://127.0.0.1:8000/). The website uses HTML, CSS and
 
 Keep the language and menu test IDs, all eight section IDs, semantic headings, UTF-8 and the viewport declaration. Test language changes, persisted preferences, 375 px portrait, short landscape, keyboard navigation and public link destinations. Follow the project conventions in [AGENTS.md](AGENTS.md), the [requirements baseline](docs/requirements.csv) and the [test record](docs/04_testing.md). Use only approved public content and list reused assets in [LICENSES.md](LICENSES.md).
 
-The deployment target is an HTTPS InfinityFree subdomain with the contents of `src/` uploaded to `htdocs/`. The public website URL is pending.
+The portfolio is live on [InfinityFree](https://david-sebelev.infy.click/). The contents of `src/` are deployed to `htdocs/`. See the [launch checks](docs/06_deployment.md).

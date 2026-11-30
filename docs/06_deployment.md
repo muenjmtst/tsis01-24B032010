@@ -1,20 +1,15 @@
 # Deployment and launch
 
-## Hosting platforms (all must use HTTPS)
+The portfolio went live on 30 November 2026 on the free InfinityFree hosting plan. [Open the portfolio](https://david-sebelev.infy.click/).
 
-InfinityFree free hosting. The account was created on 30 November 2026.
+The deployed source revision is `834147d`. The contents of `src/` were uploaded to `htdocs/`, including the HTTPS redirect in `.htaccess`.
 
-## Public URL
+## Checks on the hosted site
 
-Assigned subdomain: `david-sebelev.infy.click`. HTTPS delivery of the portfolio still needs verification after upload.
+- Safari opened the portfolio on the public HTTPS address.
+- Chromium loaded the live page and selected Kazakh, Russian and English at both 375 px and 1280 px. Project navigation worked at both widths, including through the mobile menu. Both project links and the author's mail link were present. The page fit the viewport in all six cases.
+- The hosted HTML, stylesheet, both JavaScript files and SVG each returned HTTP 200 and matched the local files byte for byte.
+- A separate browser visit starting on HTTP reached the HTTPS portfolio. InfinityFree set the technical browser-check cookie `__test` on a fresh visit. The live privacy text discloses it.
+- The content itself supports a JavaScript-free fallback. Visitors may need JavaScript to pass InfinityFree’s initial browser check.
 
-## Release tag
-
-## Launch date
-
-## Screenshots
-
-## Checks on hosted site
-
-## Hosting limitations
-
+[Browser observations and hashes](evidence/launch-834147d/live.json) · [Desktop](evidence/launch-834147d/desktop.png) · [Mobile](evidence/launch-834147d/mobile.png)
