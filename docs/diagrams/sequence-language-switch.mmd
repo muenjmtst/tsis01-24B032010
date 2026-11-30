@@ -1,0 +1,22 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant A as app.js
+    participant T as translations.js
+    participant D as DOM
+    participant L as localStorage
+    V->>B: Open site
+    B->>A: DOMContentLoaded
+    A->>L: Read saved language (try/catch)
+    L-->>A: kk, ru, en or nothing
+    A->>A: Choose language (saved, else browser, else en)
+    A->>T: Get strings for chosen language
+    T-->>A: Translation object
+    A->>D: Fill data-i18n texts, alt, aria-label, title, meta
+    A->>D: Set html lang attribute
+    V->>D: Click lang-ru button
+    D->>A: click event
+    A->>T: Get strings for ru
+    T-->>A: Translation object
+    A->>D: Re-render texts and set html lang to ru
+    A->>L: Save ru (try/catch)

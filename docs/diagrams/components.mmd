@@ -1,0 +1,16 @@
+flowchart LR
+    subgraph Src["src/ (uploaded to htdocs)"]
+        IDX["index.html - semantic markup, data-section blocks"]
+        CSS["css/styles.css - theme variables, layout, animations"]
+        TR["js/translations.js - kk, ru, en text"]
+        APP["js/app.js - language switch, menu, scroll reveal"]
+        IMG["assets/ - own images and inline SVG icons"]
+    end
+    IDX --> CSS
+    IDX --> TR
+    IDX --> APP
+    IDX --> IMG
+    APP --> TR
+    APP --> LS[("localStorage: language only")]
+    HOST["InfinityFree hosting + free subdomain (HTTPS)"] --> IDX
+    VIS["Visitor browser"] --> HOST
