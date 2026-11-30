@@ -6,6 +6,7 @@ The deployed source revision is `834147d`. The contents of `src/` were uploaded 
 
 ## Checks on the hosted site
 
+- On 30 November 2026, the author confirmed that the public portfolio link opened on both a phone and a computer.
 - Safari opened the portfolio on the public HTTPS address.
 - Chromium loaded the live page and selected Kazakh, Russian and English at both 375 px and 1280 px. Project navigation worked at both widths, including through the mobile menu. Both project links and the author's mail link were present. The page fit the viewport in all six cases.
 - The hosted HTML, stylesheet, both JavaScript files and SVG each returned HTTP 200 and matched the local files byte for byte.
