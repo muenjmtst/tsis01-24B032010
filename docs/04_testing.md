@@ -9,7 +9,7 @@ The [official test register](tests.csv) records the first 14 local cases from St
 | Acceptance criterion | Local tests | Outcome and scope |
 | --- | --- | --- |
 | AC-01 | T-02 | Russian labels, metadata and dictionary-bound content passed. |
-| AC-02 | T-03, T-11, T-12 | Language switching, dictionary coverage and storage fallback passed. Human translation review remains open. |
+| AC-02 | T-03, T-11, T-12 | Language switching, dictionary coverage and storage fallback passed. The author subsequently approved the published wording in all three languages for v1.0. See the [content inventory](02_content_privacy.md). |
 | AC-03 | T-13 | University, degree and school rendered in every language. Official school wording remains open. |
 | AC-04 | T-06, T-07 | Both published project links opened their repositories. The student specified a disabled button for Diabetes. |
 | AC-05 | T-14 | Plans text matched the current draft inventory. |

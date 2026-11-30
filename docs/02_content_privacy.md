@@ -1,26 +1,26 @@
 # Content, privacy and ethics
 
-> The author approved the published Kazakh, Russian and English text for release v1.0 on 30 November 2026. The inventory below preserves the planning notes. See LICENSES.md for the known limits of dataset attribution.
+> The author approved the published Kazakh, Russian and English text for release v1.0 on 30 November 2026. The language columns record approval of the published wording. Review reminders in the original translation source predate this approval. See [asset and dataset provenance](../LICENSES.md).
 
 ## Content inventory (kk / ru / en)
 | Item | Section | Source | Owner | kk | ru | en |
 | --- | --- | --- | --- | --- | --- | --- |
-| Short introduction (AI/ML interest, Information Systems student) | intro | author confirmed the description of Python projects and AI/ML interests | author | TODO | TODO | TODO |
-| KBTU, B.Sc. Information Systems, 2024-2028 (expected), SITE | education | author confirmed the programme and expected graduation | author | TODO | TODO | TODO |
-| Previous high school: Gymnasium No. 93, Karaganda, graduated 2024 | education | author confirmed the school name as displayed | author | TODO | TODO | TODO |
-| Subjects: Machine Learning; Algorithms and Data Structures (C++); Object-Oriented Programming (Java); Linear Algebra; Calculus; Statistics | subjects | author's CV | author | TODO | TODO | TODO |
-| Technical skills: Python, C++, Java, SQL; NumPy, pandas, scikit-learn, Matplotlib, GeoPandas, Django, Django REST Framework, FastAPI; Git, Jupyter Notebook, Postman, Docker | projects | author's CV | author | TODO | TODO | TODO |
-| Project: UFC Fight Predictor (Python, scikit-learn, FastAPI, Docker) + GitHub link | projects | author's CV and GitHub | author | TODO | TODO | TODO |
-| Project: Diabetes Prediction, Intro to ML team project, author's role EDA Lead (Pima Indians Diabetes dataset, third-party data) | projects | author's CV; author confirmed the EDA Lead role | author and team | TODO | TODO | TODO |
-| Project: Business Location AI, in progress (Python, GeoPandas) | projects | author's CV; author confirmed the project is in development | author | TODO | TODO | TODO |
-| Languages: Russian, Kazakh, English | activities | author's CV | author | TODO | TODO | TODO |
-| Hobbies: music and guitar, gym, wrestling and MMA, marathon running, gaming | activities | author | author | TODO | TODO | TODO |
-| Achievements and extracurricular activities (none provided yet; add only what can be verified, e.g. real marathon results) | activities | TODO | author | TODO | TODO | TODO |
-| Future plans: continue studying machine learning and deep learning, with a focus on computer vision | plans | author confirmed this direction | author | TODO | TODO | TODO |
-| Contact links (email and GitHub) | contact | author supplied the public email after the peer test | author | translated | translated | translated |
-| Privacy statement | privacy | written with AI, reviewed by author | author | TODO | TODO | TODO |
-| Photograph (optional) | intro | author's own photo, TODO | author | n/a | n/a | n/a (alt text needed) |
-| Icons, fonts, libraries, datasets | all | TODO list in LICENSES.md (e.g. Pima Indians Diabetes dataset is third-party) | TODO | n/a | n/a | n/a |
+| Short introduction (AI/ML interest, Information Systems student) | intro | author confirmed the description of Python projects and AI/ML interests | author | approved | approved | approved |
+| KBTU, B.Sc. Information Systems, 2024-2028 (expected), SITE | education | author confirmed the programme and expected graduation | author | approved | approved | approved |
+| Previous high school: Gymnasium No. 93, Karaganda, graduated 2024 | education | author confirmed the school name as displayed | author | approved | approved | approved |
+| Subjects: Machine Learning; Algorithms and Data Structures (C++); Object-Oriented Programming (Java); Linear Algebra; Calculus; Statistics | subjects | author's CV | author | approved | approved | approved |
+| Technical skills: Python, C++, Java, SQL; NumPy, pandas, scikit-learn, Matplotlib, GeoPandas, Django, Django REST Framework, FastAPI; Git, Jupyter Notebook, Postman, Docker | projects | author's CV | author | approved | approved | approved |
+| Project: UFC Fight Predictor (Python, scikit-learn, FastAPI, Docker) + GitHub link | projects | author's CV and GitHub | author | approved | approved | approved |
+| Project: Diabetes Prediction, Intro to ML team project, author's role EDA Lead (Pima Indians Diabetes dataset, third-party data) | projects | author's CV; author confirmed the EDA Lead role | author and team | approved | approved | approved |
+| Project: Business Location AI, in progress (Python, GeoPandas) | projects | author's CV; author confirmed the project is in development | author | approved | approved | approved |
+| Languages: Russian, Kazakh, English | activities | author's CV | author | approved | approved | approved |
+| Hobbies: music and guitar, gym, wrestling and MMA, marathon running, gaming | activities | author | author | approved | approved | approved |
+| Separate achievement claims | activities | No verified achievement supplied | author | omitted | omitted | omitted |
+| Future plans: continue studying machine learning and deep learning, with a focus on computer vision | plans | author confirmed this direction | author | approved | approved | approved |
+| Contact links (email and GitHub) | contact | author supplied the public email after the peer test | author | approved | approved | approved |
+| Privacy statement | privacy | written with AI, reviewed by author | author | approved | approved | approved |
+| Personal photograph | intro | The site uses the DS monogram | n/a | omitted | omitted | omitted |
+| Icons, fonts and referenced dataset | all | [Sources and licenses](../LICENSES.md) | Per item in the register | n/a | n/a | n/a |
 
 Every image, icon, font, library and dataset must be listed in `LICENSES.md` with source, owner and license. A photo of another person needs that person's permission first. The Diabetes Prediction project was a team project: mention teammates only with their permission.
 

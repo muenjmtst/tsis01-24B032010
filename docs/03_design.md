@@ -1,6 +1,6 @@
 # Design
 
-> The initial wireframes preceded implementation. The student subsequently selected the light editorial layout. Teacher design checkpoint feedback is pending.
+> The initial wireframes preceded implementation. The student subsequently selected the light editorial layout.
 
 ## Sitemap and wireframes
 - Sitemap (Mermaid source): `diagrams/sitemap.mmd`. One page, `index.html`, with eight sections marked `data-section`: intro, education, subjects, activities, projects, plans, contact, privacy.
@@ -41,7 +41,7 @@ src/
 
 ## Storage
 - `localStorage` stores only the chosen language code, wrapped in try/catch; the page works if storage is empty or blocked.
-- No cookies, no server-side data, no personal data stored.
+- The portfolio code sets no cookies and has no server-side visitor database. On a first visit, InfinityFree sets the technical `__test` cookie for its browser check. The public Privacy section discloses this behavior. See the [hosted check](06_deployment.md).
 
 ## Design decisions and trade-offs
 | ID | Decision | Alternatives | Why | Trade-off |
@@ -56,4 +56,4 @@ src/
 None required. Fonts: system font stack by default; if a web font is added it must contain Kazakh letters (ә, ғ, қ, ң, ө, ұ, ү, һ, і) and be listed in `LICENSES.md` with source, owner and license. Icons: own inline SVG, or a licensed set listed in `LICENSES.md`.
 
 ## Checkpoint 02
-TODO: record the teacher's feedback and the real date after the design checkpoint. Do not invent entries.
+The student reported no instructor feedback on the design by 30 November 2026. See the [checkpoint record](08_checkpoints.md).

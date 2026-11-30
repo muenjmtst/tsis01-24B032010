@@ -1,7 +1,6 @@
 # Requirements baseline
 
-> DRAFT prepared with Claude for the author's review. The author is responsible for every statement.
-> Items marked TODO must be filled in by the author with true information.
+> Requirements baseline prepared with Claude before implementation. The [content inventory](02_content_privacy.md) records the author's release approval for the published text.
 
 ## Target audience
 - Teachers and course staff who assess this work.
@@ -49,4 +48,4 @@ Requirement IDs, user stories and acceptance criteria are in `requirements.csv` 
 | 2 | FR-08 to FR-10, NFR-05, NFR-06, US-05, US-06 (contact, privacy, navigation, mobile polish, performance) |
 
 ### What changed after supervision checkpoints
-TODO: fill in only after the real checkpoints with the teacher happen. Do not invent entries.
+The student reported no instructor feedback by 30 November 2026. No requirement changes are attributed to a supervision checkpoint. See the [checkpoint record](08_checkpoints.md).
