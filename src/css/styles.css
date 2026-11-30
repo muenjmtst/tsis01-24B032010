@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Portfolio PT Serif";
+  src: url("../assets/fonts/pt-serif-regular.ttf") format("truetype"), local("PT Serif");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   --paper: #f7f5ee;
   --ink: #232823;
@@ -8,6 +16,10 @@
   --mono: ui-monospace, Menlo, Consolas, monospace;
   --header-height: 4.5rem;
   color-scheme: light;
+}
+
+html:lang(kk), html:lang(ru) {
+  --serif: "Portfolio PT Serif", "Times New Roman", serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }

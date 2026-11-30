@@ -5,7 +5,7 @@
 ## Sitemap and wireframes
 - Sitemap (Mermaid source): `diagrams/sitemap.mmd`. One page, `index.html`, with eight sections marked `data-section`: intro, education, subjects, activities, projects, plans, contact, privacy.
 - Desktop wireframe: `diagrams/wireframe-desktop.svg`. Mobile wireframe (375 px): `diagrams/wireframe-mobile.svg`.
-- The [selected desktop concept](design-options/paper-1280.png) and [mobile concept](design-options/paper-390.png) supersede the wireframes' visual treatment. The implementation uses a warm paper background (#F7F5EE), dark ink (#232823), green links (#425E44), Georgia headings and fine rules. A DS monogram identifies the header and tab.
+- The [selected desktop concept](design-options/paper-1280.png) and [mobile concept](design-options/paper-390.png) supersede the wireframes' visual treatment. The implementation uses a warm paper background (#F7F5EE), dark ink (#232823), green links (#425E44), serif headings (PT Serif for Kazakh and Russian, Georgia for English) and fine rules. A DS monogram identifies the header and tab.
 - The introductory spread pairs the biography with the Projects section. On narrow screens the sections stack in reading order. Native disclosure controls reveal project descriptions and technical skills, including when JavaScript is unavailable.
 
 ## UML diagrams
