@@ -194,7 +194,7 @@ a:hover {
   cursor: default;
 }
 
-.lang-btn:enabled:hover {
+.lang-btn:hover:where(:enabled) {
   color: var(--text);
   background: var(--surface-soft);
 }
