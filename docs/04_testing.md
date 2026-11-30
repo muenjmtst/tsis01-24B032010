@@ -4,7 +4,7 @@
 
 The agent retested the implementation at `aacb6ba` on 30 November 2026 against the initial [audit and failures](evidence/review-4887709/audit.md). The site ran from `src/` on a local HTTP server. Chromium 159.0.8154.6 drove the regression matrix with Playwright. ECC Chrome DevTools independently inspected the navigation, translations, network and console. No browser test package is shipped with the site.
 
-The [official test register](tests.csv) records 14 executed local cases. A PASS applies to the stated steps at the tested commit. [Raw browser measurements](evidence/stage3-aacb6ba/retest.json) and [touch, dictionary and content checks](evidence/stage3-aacb6ba/supplement.json) provide the observations. The automated touch test used mobile emulation.
+The [official test register](tests.csv) records the first 14 local cases from Stage 3. A PASS applies to the stated steps at the tested commit. [Raw browser measurements](evidence/stage3-aacb6ba/retest.json) and [touch, dictionary and content checks](evidence/stage3-aacb6ba/supplement.json) provide the observations. The automated touch test used mobile emulation.
 
 | Acceptance criterion | Local tests | Outcome and scope |
 | --- | --- | --- |
@@ -29,8 +29,26 @@ The two former project CTAs opened the same profile. The corrected links opened 
 
 Normal ECC reload returned six successful responses including the avatar reused as the favicon, and the console had no messages. The local harness observed no page exceptions during the normal interactions. The reduced-motion test reported automatic scrolling and eight opaque sections. Disabling IntersectionObserver also left all sections visible. There are no forms, input submission endpoints or login flows to test. The baseline history scan and its limits are recorded in the initial audit.
 
-The public InfinityFree HTTPS URL, hosted assets, browser-engine compatibility and testing with another person are pending. The technical language checks cannot certify translation quality or approve personal disclosures.
+At the end of Stage 3, hosted checks, cross-engine checks and a session with another person were pending. The technical language checks cannot certify translation quality or approve personal disclosures.
+
+## Stage 4 coverage review
+
+On 30 November 2026, the 14 Stage 3 rows already referenced every AC from AC-01 to AC-08. Gaps remained in cross-engine operation, automated accessibility, measured first-load transfer, browser privacy state, navigation history, language defaults, current Git history and recoverability. Some areas had observations in the initial audit but no dedicated test row for this revision.
+
+The agent added and executed T-15 through T-28 against repository commit `a5f211a` (same website as `aacb6ba`). All 14 new cases passed their stated assertions. The register now contains 28 executed local cases across both stages. [Per-test observations](evidence/stage4-a5f211a/results.json) and [axe scans](evidence/stage4-a5f211a/axe.json) accompany the register.
+
+| Additional coverage | Tests | Observed result |
+| --- | --- | --- |
+| Different browser engines; AC-08 | T-15, T-16 | Firefox 159.0 and Playwright WebKit 27.2 each passed 9 language/viewport combinations, including 667×375 landscape. WebKit is an engine test. No physical iPhone or branded Safari test is claimed. |
+| Accessibility and semantics; NFR-02 | T-17, T-22, T-23, T-28 | Nine axe scans reported no automated violations. Axe marked contrast incomplete; the follow-up measured all 44 flagged node/state observations. The minimum ratio was 6.29:1. The skip link, keyboard language controls, document outline, localized image alternative and grading markers were also checked. |
+| Performance and assets; NFR-05 | T-18, T-23 | Chromium received 64,739 bytes across five cold local requests, below the 1.5 MB budget. A separate ECC reload recorded six HTTP 200 responses including the favicon request and an empty console. |
+| Runtime privacy and Git integrity; NFR-03/04 | T-19, T-24, T-25 | No third-party requests or cookies were observed on loopback. Only the language code was stored. The scoped history scan found no matching secret or phone signatures. Local Git could reproduce all tracked website files; the tracked remote still contains an earlier site version. |
+| Language defaults, navigation continuity and failure handling; AC-02/08 | T-20, T-21, T-26, T-27 | Browser locale fallback, invalid saved preference, direct file preview, missing single-key fallback, deep linking and Back/Forward passed. |
+
+The evidence for AC-01, AC-03, AC-04 and AC-05 continues to include the corresponding Stage 3 rows above. AC-06 also has T-19. AC-07 retains the Stage 3 width matrix, supplemented by the width assertions in both compatibility cases. Extra checks without an AC ID are allowed by the Submission Guide.
+
+Forms, authentication and server-side input validation are inapplicable to this static site. The remaining quality evidence is a real session with another person, the student's language/content approval, and live HTTPS, assets, privacy and desktop/mobile checks after InfinityFree deployment. The alternative visual concepts are proposals. Repeat affected layout, contrast, language and navigation checks if a redesign is implemented.
 
 ## Manual user testing
 
-No participant session has been recorded. Ask another person to choose a language, open the menu on a phone, locate the school, open a project, and find Contact. Record the date, anonymous participant label, device/browser, observed outcome, comments and any defects after the session occurs.
+Use the [five-minute peer session and blank observation sheet](peer-test.md). Participant results are pending.

@@ -1,0 +1,92 @@
+[
+  {
+    "width": 375,
+    "lang": "en",
+    "menuOpen": false,
+    "violations": [],
+    "passes": 24,
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 375,
+    "lang": "en",
+    "menuOpen": true,
+    "violations": [],
+    "passes": 24,
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 375,
+    "lang": "ru",
+    "menuOpen": false,
+    "violations": [],
+    "passes": 24,
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 375,
+    "lang": "ru",
+    "menuOpen": true,
+    "violations": [],
+    "passes": 24,
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 375,
+    "lang": "kk",
+    "menuOpen": false,
+    "violations": [],
+    "passes": 24,
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 375,
+    "lang": "kk",
+    "menuOpen": true,
+    "violations": [],
+    "passes": 24,
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 1440,
+    "lang": "en",
+    "menuOpen": false,
+    "violations": [],
+    "passes": 24,
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 1440,
+    "lang": "ru",
+    "menuOpen": false,
+    "violations": [],
+    "passes": 24,
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 1440,
+    "lang": "kk",
+    "menuOpen": false,
+    "violations": [],
+    "passes": 24,
+    "incomplete": [
+      "color-contrast"
+    ]
+  }
+]
