@@ -1,0 +1,1554 @@
+{
+  "retest": {
+    "browser": "159.0.8154.6",
+    "layout": [
+      {
+        "lang": "kk",
+        "width": 320,
+        "scrollWidth": 320,
+        "clipped": []
+      },
+      {
+        "lang": "ru",
+        "width": 320,
+        "scrollWidth": 320,
+        "clipped": []
+      },
+      {
+        "lang": "en",
+        "width": 320,
+        "scrollWidth": 320,
+        "clipped": []
+      },
+      {
+        "lang": "kk",
+        "width": 375,
+        "scrollWidth": 375,
+        "clipped": []
+      },
+      {
+        "lang": "ru",
+        "width": 375,
+        "scrollWidth": 375,
+        "clipped": []
+      },
+      {
+        "lang": "en",
+        "width": 375,
+        "scrollWidth": 375,
+        "clipped": []
+      },
+      {
+        "lang": "kk",
+        "width": 667,
+        "scrollWidth": 667,
+        "clipped": []
+      },
+      {
+        "lang": "ru",
+        "width": 667,
+        "scrollWidth": 667,
+        "clipped": []
+      },
+      {
+        "lang": "en",
+        "width": 667,
+        "scrollWidth": 667,
+        "clipped": []
+      },
+      {
+        "lang": "kk",
+        "width": 768,
+        "scrollWidth": 768,
+        "clipped": []
+      },
+      {
+        "lang": "ru",
+        "width": 768,
+        "scrollWidth": 768,
+        "clipped": []
+      },
+      {
+        "lang": "en",
+        "width": 768,
+        "scrollWidth": 768,
+        "clipped": []
+      },
+      {
+        "lang": "kk",
+        "width": 960,
+        "scrollWidth": 960,
+        "clipped": []
+      },
+      {
+        "lang": "ru",
+        "width": 960,
+        "scrollWidth": 960,
+        "clipped": []
+      },
+      {
+        "lang": "en",
+        "width": 960,
+        "scrollWidth": 960,
+        "clipped": []
+      },
+      {
+        "lang": "kk",
+        "width": 961,
+        "scrollWidth": 961,
+        "clipped": []
+      },
+      {
+        "lang": "ru",
+        "width": 961,
+        "scrollWidth": 961,
+        "clipped": []
+      },
+      {
+        "lang": "en",
+        "width": 961,
+        "scrollWidth": 961,
+        "clipped": []
+      },
+      {
+        "lang": "kk",
+        "width": 1024,
+        "scrollWidth": 1024,
+        "clipped": []
+      },
+      {
+        "lang": "ru",
+        "width": 1024,
+        "scrollWidth": 1024,
+        "clipped": []
+      },
+      {
+        "lang": "en",
+        "width": 1024,
+        "scrollWidth": 1024,
+        "clipped": []
+      },
+      {
+        "lang": "kk",
+        "width": 1100,
+        "scrollWidth": 1100,
+        "clipped": []
+      },
+      {
+        "lang": "ru",
+        "width": 1100,
+        "scrollWidth": 1100,
+        "clipped": []
+      },
+      {
+        "lang": "en",
+        "width": 1100,
+        "scrollWidth": 1100,
+        "clipped": []
+      },
+      {
+        "lang": "kk",
+        "width": 1200,
+        "scrollWidth": 1200,
+        "clipped": []
+      },
+      {
+        "lang": "ru",
+        "width": 1200,
+        "scrollWidth": 1200,
+        "clipped": []
+      },
+      {
+        "lang": "en",
+        "width": 1200,
+        "scrollWidth": 1200,
+        "clipped": []
+      },
+      {
+        "lang": "kk",
+        "width": 1201,
+        "scrollWidth": 1201,
+        "clipped": []
+      },
+      {
+        "lang": "ru",
+        "width": 1201,
+        "scrollWidth": 1201,
+        "clipped": []
+      },
+      {
+        "lang": "en",
+        "width": 1201,
+        "scrollWidth": 1201,
+        "clipped": []
+      },
+      {
+        "lang": "kk",
+        "width": 1280,
+        "scrollWidth": 1280,
+        "clipped": []
+      },
+      {
+        "lang": "ru",
+        "width": 1280,
+        "scrollWidth": 1280,
+        "clipped": []
+      },
+      {
+        "lang": "en",
+        "width": 1280,
+        "scrollWidth": 1280,
+        "clipped": []
+      },
+      {
+        "lang": "kk",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clipped": []
+      },
+      {
+        "lang": "ru",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clipped": []
+      },
+      {
+        "lang": "en",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clipped": []
+      }
+    ],
+    "translations": {
+      "kk": {
+        "mismatches": [],
+        "metadata": true,
+        "alt": "DS монограммасы",
+        "pressed": [
+          "KK"
+        ],
+        "charset": "UTF-8",
+        "tag": "Негізгі",
+        "landmark": "Негізгі навигация",
+        "sections": [
+          "intro",
+          "projects",
+          "education",
+          "subjects",
+          "activities",
+          "plans",
+          "contact",
+          "privacy"
+        ]
+      },
+      "ru": {
+        "mismatches": [],
+        "metadata": true,
+        "alt": "Монограмма DS",
+        "pressed": [
+          "RU"
+        ],
+        "charset": "UTF-8",
+        "tag": "Базовый",
+        "landmark": "Основная навигация",
+        "sections": [
+          "intro",
+          "projects",
+          "education",
+          "subjects",
+          "activities",
+          "plans",
+          "contact",
+          "privacy"
+        ]
+      },
+      "en": {
+        "mismatches": [],
+        "metadata": true,
+        "alt": "DS monogram",
+        "pressed": [
+          "EN"
+        ],
+        "charset": "UTF-8",
+        "tag": "Core",
+        "landmark": "Primary navigation",
+        "sections": [
+          "intro",
+          "projects",
+          "education",
+          "subjects",
+          "activities",
+          "plans",
+          "contact",
+          "privacy"
+        ]
+      }
+    },
+    "anchorClicks": [
+      [
+        375,
+        812,
+        "kk",
+        "intro",
+        56
+      ],
+      [
+        375,
+        812,
+        "kk",
+        "education",
+        72
+      ],
+      [
+        375,
+        812,
+        "kk",
+        "subjects",
+        72
+      ],
+      [
+        375,
+        812,
+        "kk",
+        "activities",
+        72
+      ],
+      [
+        375,
+        812,
+        "kk",
+        "projects",
+        72
+      ],
+      [
+        375,
+        812,
+        "kk",
+        "plans",
+        72
+      ],
+      [
+        375,
+        812,
+        "kk",
+        "contact",
+        72
+      ],
+      [
+        375,
+        812,
+        "kk",
+        "privacy",
+        137
+      ],
+      [
+        375,
+        812,
+        "ru",
+        "intro",
+        56
+      ],
+      [
+        375,
+        812,
+        "ru",
+        "education",
+        72
+      ],
+      [
+        375,
+        812,
+        "ru",
+        "subjects",
+        72
+      ],
+      [
+        375,
+        812,
+        "ru",
+        "activities",
+        72
+      ],
+      [
+        375,
+        812,
+        "ru",
+        "projects",
+        72
+      ],
+      [
+        375,
+        812,
+        "ru",
+        "plans",
+        72
+      ],
+      [
+        375,
+        812,
+        "ru",
+        "contact",
+        72
+      ],
+      [
+        375,
+        812,
+        "ru",
+        "privacy",
+        144
+      ],
+      [
+        375,
+        812,
+        "en",
+        "intro",
+        56
+      ],
+      [
+        375,
+        812,
+        "en",
+        "education",
+        72
+      ],
+      [
+        375,
+        812,
+        "en",
+        "subjects",
+        72
+      ],
+      [
+        375,
+        812,
+        "en",
+        "activities",
+        72
+      ],
+      [
+        375,
+        812,
+        "en",
+        "projects",
+        72
+      ],
+      [
+        375,
+        812,
+        "en",
+        "plans",
+        72
+      ],
+      [
+        375,
+        812,
+        "en",
+        "contact",
+        72
+      ],
+      [
+        375,
+        812,
+        "en",
+        "privacy",
+        264
+      ],
+      [
+        667,
+        375,
+        "kk",
+        "intro",
+        56
+      ],
+      [
+        667,
+        375,
+        "kk",
+        "education",
+        72
+      ],
+      [
+        667,
+        375,
+        "kk",
+        "subjects",
+        72
+      ],
+      [
+        667,
+        375,
+        "kk",
+        "activities",
+        72
+      ],
+      [
+        667,
+        375,
+        "kk",
+        "projects",
+        72
+      ],
+      [
+        667,
+        375,
+        "kk",
+        "plans",
+        72
+      ],
+      [
+        667,
+        375,
+        "kk",
+        "contact",
+        72
+      ],
+      [
+        667,
+        375,
+        "kk",
+        "privacy",
+        72
+      ],
+      [
+        667,
+        375,
+        "ru",
+        "intro",
+        56
+      ],
+      [
+        667,
+        375,
+        "ru",
+        "education",
+        72
+      ],
+      [
+        667,
+        375,
+        "ru",
+        "subjects",
+        72
+      ],
+      [
+        667,
+        375,
+        "ru",
+        "activities",
+        72
+      ],
+      [
+        667,
+        375,
+        "ru",
+        "projects",
+        72
+      ],
+      [
+        667,
+        375,
+        "ru",
+        "plans",
+        72
+      ],
+      [
+        667,
+        375,
+        "ru",
+        "contact",
+        72
+      ],
+      [
+        667,
+        375,
+        "ru",
+        "privacy",
+        72
+      ],
+      [
+        667,
+        375,
+        "en",
+        "intro",
+        56
+      ],
+      [
+        667,
+        375,
+        "en",
+        "education",
+        72
+      ],
+      [
+        667,
+        375,
+        "en",
+        "subjects",
+        72
+      ],
+      [
+        667,
+        375,
+        "en",
+        "activities",
+        72
+      ],
+      [
+        667,
+        375,
+        "en",
+        "projects",
+        72
+      ],
+      [
+        667,
+        375,
+        "en",
+        "plans",
+        72
+      ],
+      [
+        667,
+        375,
+        "en",
+        "contact",
+        72
+      ],
+      [
+        667,
+        375,
+        "en",
+        "privacy",
+        72
+      ],
+      [
+        1024,
+        768,
+        "kk",
+        "intro",
+        72
+      ],
+      [
+        1024,
+        768,
+        "kk",
+        "education",
+        88
+      ],
+      [
+        1024,
+        768,
+        "kk",
+        "subjects",
+        88
+      ],
+      [
+        1024,
+        768,
+        "kk",
+        "activities",
+        88
+      ],
+      [
+        1024,
+        768,
+        "kk",
+        "projects",
+        88
+      ],
+      [
+        1024,
+        768,
+        "kk",
+        "plans",
+        88
+      ],
+      [
+        1024,
+        768,
+        "kk",
+        "contact",
+        134
+      ],
+      [
+        1024,
+        768,
+        "kk",
+        "privacy",
+        307
+      ],
+      [
+        1024,
+        768,
+        "ru",
+        "intro",
+        72
+      ],
+      [
+        1024,
+        768,
+        "ru",
+        "education",
+        88
+      ],
+      [
+        1024,
+        768,
+        "ru",
+        "subjects",
+        88
+      ],
+      [
+        1024,
+        768,
+        "ru",
+        "activities",
+        88
+      ],
+      [
+        1024,
+        768,
+        "ru",
+        "projects",
+        88
+      ],
+      [
+        1024,
+        768,
+        "ru",
+        "plans",
+        88
+      ],
+      [
+        1024,
+        768,
+        "ru",
+        "contact",
+        133
+      ],
+      [
+        1024,
+        768,
+        "ru",
+        "privacy",
+        307
+      ],
+      [
+        1024,
+        768,
+        "en",
+        "intro",
+        72
+      ],
+      [
+        1024,
+        768,
+        "en",
+        "education",
+        88
+      ],
+      [
+        1024,
+        768,
+        "en",
+        "subjects",
+        88
+      ],
+      [
+        1024,
+        768,
+        "en",
+        "activities",
+        88
+      ],
+      [
+        1024,
+        768,
+        "en",
+        "projects",
+        88
+      ],
+      [
+        1024,
+        768,
+        "en",
+        "plans",
+        88
+      ],
+      [
+        1024,
+        768,
+        "en",
+        "contact",
+        208
+      ],
+      [
+        1024,
+        768,
+        "en",
+        "privacy",
+        381
+      ],
+      [
+        1440,
+        900,
+        "kk",
+        "intro",
+        72
+      ],
+      [
+        1440,
+        900,
+        "kk",
+        "education",
+        88
+      ],
+      [
+        1440,
+        900,
+        "kk",
+        "subjects",
+        88
+      ],
+      [
+        1440,
+        900,
+        "kk",
+        "activities",
+        88
+      ],
+      [
+        1440,
+        900,
+        "kk",
+        "projects",
+        88
+      ],
+      [
+        1440,
+        900,
+        "kk",
+        "plans",
+        88
+      ],
+      [
+        1440,
+        900,
+        "kk",
+        "contact",
+        280
+      ],
+      [
+        1440,
+        900,
+        "kk",
+        "privacy",
+        483
+      ],
+      [
+        1440,
+        900,
+        "ru",
+        "intro",
+        72
+      ],
+      [
+        1440,
+        900,
+        "ru",
+        "education",
+        88
+      ],
+      [
+        1440,
+        900,
+        "ru",
+        "subjects",
+        88
+      ],
+      [
+        1440,
+        900,
+        "ru",
+        "activities",
+        88
+      ],
+      [
+        1440,
+        900,
+        "ru",
+        "projects",
+        88
+      ],
+      [
+        1440,
+        900,
+        "ru",
+        "plans",
+        88
+      ],
+      [
+        1440,
+        900,
+        "ru",
+        "contact",
+        280
+      ],
+      [
+        1440,
+        900,
+        "ru",
+        "privacy",
+        483
+      ],
+      [
+        1440,
+        900,
+        "en",
+        "intro",
+        72
+      ],
+      [
+        1440,
+        900,
+        "en",
+        "education",
+        88
+      ],
+      [
+        1440,
+        900,
+        "en",
+        "subjects",
+        88
+      ],
+      [
+        1440,
+        900,
+        "en",
+        "activities",
+        88
+      ],
+      [
+        1440,
+        900,
+        "en",
+        "projects",
+        88
+      ],
+      [
+        1440,
+        900,
+        "en",
+        "plans",
+        143
+      ],
+      [
+        1440,
+        900,
+        "en",
+        "contact",
+        338
+      ],
+      [
+        1440,
+        900,
+        "en",
+        "privacy",
+        533
+      ]
+    ],
+    "keyboard": {
+      "firstFocus": "#intro",
+      "lastFocus": "#privacy",
+      "lastLinkBottom": 356.625,
+      "panelScrollTop": 53,
+      "targetFocus": "#privacy",
+      "escape": "menu",
+      "resize": "closed"
+    },
+    "persistence": "kk after reload",
+    "diabetes": {
+      "urls": 0,
+      "disabled": true,
+      "checkedLanguages": [
+        "kk",
+        "ru",
+        "en"
+      ]
+    },
+    "external": [
+      {
+        "destination": "https://github.com/muenjmtst/ufc-fight-predictor",
+        "status": 200,
+        "opener": null
+      },
+      {
+        "destination": "https://github.com/muenjmtst/business-location-ai",
+        "status": 200,
+        "opener": null
+      },
+      {
+        "destination": "https://github.com/muenjmtst",
+        "status": 200,
+        "opener": null
+      }
+    ],
+    "assets": {
+      "/": 200,
+      "css/styles.css": 200,
+      "assets/avatar.svg": 200,
+      "js/translations.js": 200,
+      "js/app.js": 200
+    },
+    "normalPageErrors": [],
+    "no-script": {
+      "lang": "en",
+      "visible": 8,
+      "hash": "#projects",
+      "motion": "smooth"
+    },
+    "app-blocked": {
+      "lang": "en",
+      "visible": 8,
+      "hash": "#projects",
+      "motion": "smooth"
+    },
+    "dictionary-blocked": {
+      "lang": "en",
+      "visible": 8,
+      "hash": "#projects",
+      "motion": "smooth"
+    },
+    "storage-blocked": {
+      "lang": "kk",
+      "visible": 8,
+      "hash": "",
+      "motion": "smooth"
+    },
+    "no-observer": {
+      "lang": "ru",
+      "visible": 8,
+      "hash": "",
+      "motion": "smooth"
+    },
+    "reduce-motion": {
+      "lang": "ru",
+      "visible": 8,
+      "hash": "",
+      "motion": "auto"
+    }
+  },
+  "chromium": {
+    "T-17": {
+      "result": "PASS",
+      "data": {
+        "version": "4.10.3",
+        "scans": 9,
+        "violations": 0,
+        "report": "axe.json"
+      }
+    },
+    "T-18": {
+      "result": "PASS",
+      "data": {
+        "totalBytes": 56753,
+        "responses": [
+          {
+            "path": "",
+            "status": 200,
+            "wireBytes": 15597
+          },
+          {
+            "path": "css/styles.css",
+            "status": 200,
+            "wireBytes": 7547
+          },
+          {
+            "path": "assets/avatar.svg",
+            "status": 200,
+            "wireBytes": 425
+          },
+          {
+            "path": "js/translations.js",
+            "status": 200,
+            "wireBytes": 25803
+          },
+          {
+            "path": "js/app.js",
+            "status": 200,
+            "wireBytes": 7381
+          }
+        ],
+        "limitBytes": 1500000
+      }
+    },
+    "T-19": {
+      "result": "PASS",
+      "data": {
+        "languages": [
+          "kk",
+          "en",
+          "ru"
+        ],
+        "cookies": 0,
+        "sessionStorageKeys": 0,
+        "localStorageKeys": [
+          "site_lang"
+        ],
+        "thirdPartyRequests": 0,
+        "forms": 0,
+        "externalLinkProtocols": [
+          "https:"
+        ],
+        "visibleIdOrPhoneMatches": 0
+      }
+    },
+    "T-20": {
+      "result": "PASS",
+      "data": [
+        [
+          "kk-KZ",
+          null,
+          "kk"
+        ],
+        [
+          "ru-RU",
+          "invalid",
+          "ru"
+        ],
+        [
+          "fr-FR",
+          null,
+          "en"
+        ],
+        [
+          "en-US",
+          "kk",
+          "kk"
+        ]
+      ]
+    },
+    "T-21": {
+      "result": "PASS",
+      "data": [
+        "direct #subjects",
+        "back #projects",
+        "forward #plans",
+        "KK kept #plans"
+      ]
+    },
+    "T-22": {
+      "result": "PASS",
+      "data": {
+        "skipFocus": "main",
+        "visibleOutline": [
+          "solid",
+          8
+        ],
+        "keyboardLanguageOrder": [
+          "lang-kk",
+          "lang-ru",
+          "lang-en"
+        ]
+      }
+    },
+    "T-23": {
+      "result": "PASS",
+      "data": {
+        "markers": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "sections": [
+          [
+            "intro",
+            "intro"
+          ],
+          [
+            "projects",
+            "projects"
+          ],
+          [
+            "education",
+            "education"
+          ],
+          [
+            "subjects",
+            "subjects"
+          ],
+          [
+            "activities",
+            "activities"
+          ],
+          [
+            "plans",
+            "plans"
+          ],
+          [
+            "contact",
+            "contact"
+          ],
+          [
+            "privacy",
+            "privacy"
+          ]
+        ],
+        "brokenAnchors": 0,
+        "duplicateIds": 0,
+        "charset": "UTF-8",
+        "viewport": "width=device-width, initial-scale=1.0",
+        "headings": [
+          1,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          2,
+          2,
+          2
+        ],
+        "validImages": true
+      }
+    }
+  },
+  "webkit": {
+    "T-15": {
+      "result": "PASS",
+      "data": {
+        "engine": "webkit",
+        "version": "27.2",
+        "sizesAndLanguages": [
+          [
+            1440,
+            900,
+            "kk"
+          ],
+          [
+            1440,
+            900,
+            "ru"
+          ],
+          [
+            1440,
+            900,
+            "en"
+          ],
+          [
+            375,
+            812,
+            "kk"
+          ],
+          [
+            375,
+            812,
+            "ru"
+          ],
+          [
+            375,
+            812,
+            "en"
+          ],
+          [
+            667,
+            375,
+            "kk"
+          ],
+          [
+            667,
+            375,
+            "ru"
+          ],
+          [
+            667,
+            375,
+            "en"
+          ]
+        ],
+        "linksPerCombination": 2
+      }
+    }
+  },
+  "firefox": {
+    "T-16": {
+      "result": "PASS",
+      "data": {
+        "engine": "firefox",
+        "version": "159.0",
+        "sizesAndLanguages": [
+          [
+            1440,
+            900,
+            "kk"
+          ],
+          [
+            1440,
+            900,
+            "ru"
+          ],
+          [
+            1440,
+            900,
+            "en"
+          ],
+          [
+            375,
+            812,
+            "kk"
+          ],
+          [
+            375,
+            812,
+            "ru"
+          ],
+          [
+            375,
+            812,
+            "en"
+          ],
+          [
+            667,
+            375,
+            "kk"
+          ],
+          [
+            667,
+            375,
+            "ru"
+          ],
+          [
+            667,
+            375,
+            "en"
+          ]
+        ],
+        "linksPerCombination": 2
+      }
+    }
+  },
+  "axe": [
+    {
+      "width": 375,
+      "lang": "en",
+      "menuOpen": false,
+      "violations": [],
+      "passes": 25,
+      "incomplete": []
+    },
+    {
+      "width": 375,
+      "lang": "en",
+      "menuOpen": true,
+      "violations": [],
+      "passes": 25,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 375,
+      "lang": "ru",
+      "menuOpen": false,
+      "violations": [],
+      "passes": 25,
+      "incomplete": []
+    },
+    {
+      "width": 375,
+      "lang": "ru",
+      "menuOpen": true,
+      "violations": [],
+      "passes": 25,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 375,
+      "lang": "kk",
+      "menuOpen": false,
+      "violations": [],
+      "passes": 25,
+      "incomplete": []
+    },
+    {
+      "width": 375,
+      "lang": "kk",
+      "menuOpen": true,
+      "violations": [],
+      "passes": 25,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "menuOpen": false,
+      "violations": [],
+      "passes": 25,
+      "incomplete": []
+    },
+    {
+      "width": 1440,
+      "lang": "ru",
+      "menuOpen": false,
+      "violations": [],
+      "passes": 25,
+      "incomplete": []
+    },
+    {
+      "width": 1440,
+      "lang": "kk",
+      "menuOpen": false,
+      "violations": [],
+      "passes": 25,
+      "incomplete": []
+    }
+  ],
+  "disclosures": {
+    "keyboardOpenClose": [
+      [
+        1280,
+        "kk",
+        "Python · scikit-learn · FastAPI · Docker"
+      ],
+      [
+        1280,
+        "kk",
+        "Python · EDA Lead · Pima Indians Diabetes Dataset"
+      ],
+      [
+        1280,
+        "kk",
+        "Python · GeoPandas"
+      ],
+      [
+        1280,
+        "kk",
+        "Техникалық дағдылар"
+      ],
+      [
+        1280,
+        "ru",
+        "Python · scikit-learn · FastAPI · Docker"
+      ],
+      [
+        1280,
+        "ru",
+        "Python · EDA Lead · Pima Indians Diabetes Dataset"
+      ],
+      [
+        1280,
+        "ru",
+        "Python · GeoPandas"
+      ],
+      [
+        1280,
+        "ru",
+        "Технические навыки"
+      ],
+      [
+        1280,
+        "en",
+        "Python · scikit-learn · FastAPI · Docker"
+      ],
+      [
+        1280,
+        "en",
+        "Python · EDA Lead · Pima Indians Diabetes Dataset"
+      ],
+      [
+        1280,
+        "en",
+        "Python · GeoPandas"
+      ],
+      [
+        1280,
+        "en",
+        "Technical Skills"
+      ],
+      [
+        390,
+        "kk",
+        "Python · scikit-learn · FastAPI · Docker"
+      ],
+      [
+        390,
+        "kk",
+        "Python · EDA Lead · Pima Indians Diabetes Dataset"
+      ],
+      [
+        390,
+        "kk",
+        "Python · GeoPandas"
+      ],
+      [
+        390,
+        "kk",
+        "Техникалық дағдылар"
+      ],
+      [
+        390,
+        "ru",
+        "Python · scikit-learn · FastAPI · Docker"
+      ],
+      [
+        390,
+        "ru",
+        "Python · EDA Lead · Pima Indians Diabetes Dataset"
+      ],
+      [
+        390,
+        "ru",
+        "Python · GeoPandas"
+      ],
+      [
+        390,
+        "ru",
+        "Технические навыки"
+      ],
+      [
+        390,
+        "en",
+        "Python · scikit-learn · FastAPI · Docker"
+      ],
+      [
+        390,
+        "en",
+        "Python · EDA Lead · Pima Indians Diabetes Dataset"
+      ],
+      [
+        390,
+        "en",
+        "Python · GeoPandas"
+      ],
+      [
+        390,
+        "en",
+        "Technical Skills"
+      ]
+    ],
+    "expandedAxeWidths": [
+      1280,
+      390
+    ],
+    "expandedViolations": 0
+  },
+  "sourceCommit": "e4a6e91"
+}

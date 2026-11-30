@@ -49,6 +49,12 @@ The evidence for AC-01, AC-03, AC-04 and AC-05 continues to include the correspo
 
 Forms, authentication and server-side input validation are inapplicable to this static site. The remaining quality evidence is a real session with another person, the student's language/content approval, and live HTTPS, assets, privacy and desktop/mobile checks after InfinityFree deployment. The alternative visual concepts are proposals. Repeat affected layout, contrast, language and navigation checks if a redesign is implemented.
 
+## Editorial redesign regression
+
+The approved light layout was implemented at `e4a6e91`. The agent repeated the affected checks on the local website. Chromium passed all 36 viewport/language combinations and 96 anchor clicks, as well as the failure-mode, keyboard and external-link checks. The selected language uses a persistent underline. WebKit and Firefox each passed their nine language/viewport combinations. Nine collapsed-content axe scans and two additional expanded-content scans reported no automated violations. The 24 keyboard disclosure combinations covered four controls, two widths and three languages. This local run is separate from the participant session.
+
+[Full results](evidence/editorial-e4a6e91/observations.json) · [Desktop](evidence/editorial-e4a6e91/desktop.png) · [Mobile](evidence/editorial-e4a6e91/mobile.png)
+
 ## Manual user testing
 
 Use the [five-minute peer session and blank observation sheet](peer-test.md). Participant results are pending.

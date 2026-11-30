@@ -20,7 +20,7 @@ Open [the local preview](http://127.0.0.1:8000/). The website uses HTML, CSS and
 | `src/css/styles.css` | Responsive layout, focus styles and reduced-motion support |
 | `src/js/translations.js` | Interface text, metadata and accessibility labels in all three languages |
 | `src/js/app.js` | Language selection, local storage, menu disclosure and optional section animation |
-| `src/assets/` | Local artwork, including the avatar used as the tab icon |
+| `src/assets/` | Local artwork, including the DS monogram used in the header and tab |
 | `docs/` | Requirements, designs, acceptance criteria, test records and review evidence |
 | `ai/` and `submission/` | AI exchange records and course submission materials |
 

@@ -1,11 +1,12 @@
 # Design
 
-> DRAFT prepared with Claude for the author's review (style chosen by the author: light and bright). Palette and structure are proposals until the author and the teacher approve them at checkpoint 02. The author must be able to explain every decision.
+> The initial wireframes preceded implementation. The student subsequently selected the light editorial layout. Teacher design checkpoint feedback is pending.
 
 ## Sitemap and wireframes
 - Sitemap (Mermaid source): `diagrams/sitemap.mmd`. One page, `index.html`, with eight sections marked `data-section`: intro, education, subjects, activities, projects, plans, contact, privacy.
 - Desktop wireframe: `diagrams/wireframe-desktop.svg`. Mobile wireframe (375 px): `diagrams/wireframe-mobile.svg`.
-- Visual direction (proposal): light warm-white background (`#FFFDF7`), dark text (`#1F2937`), bright accents: indigo `#4F46E5` for buttons and links (white text on it passes contrast), coral `#FF5A5F`, yellow `#FFC93C` and teal `#00B8A9` for decoration only, never for small text. All contrast values must be checked during testing.
+- The [selected desktop concept](design-options/paper-1280.png) and [mobile concept](design-options/paper-390.png) supersede the wireframes' visual treatment. The implementation uses a warm paper background (#F7F5EE), dark ink (#232823), green links (#425E44), Georgia headings and fine rules. A DS monogram identifies the header and tab.
+- The introductory spread pairs the biography with the Projects section. On narrow screens the sections stack in reading order. Native disclosure controls reveal project descriptions and technical skills, including when JavaScript is unavailable.
 
 ## UML diagrams
 - Sequence diagram of language switching: `diagrams/sequence-language-switch.mmd`.
@@ -49,6 +50,7 @@ src/
 | D-02 | Translations in a JS object file loaded by a script tag | JSON loaded with fetch; separate HTML file per language | Works when opened from a file, one source of truth, language switch without reload | All three languages are downloaded (small); weaker SEO than separate language pages |
 | D-03 | Vanilla CSS with variables, no CSS framework | Bootstrap, Tailwind | Own unique look, no external dependency or CDN, smaller risk of similar sites | More CSS to write and maintain |
 | D-04 | No login and no form that stores data | Contact form with PHP; authenticated area | No threat model needed, smaller attack surface, public repository stays clean | Visitors contact through a link, not a form |
+| D-05 | Light editorial spread with a project index and expandable details | Dark project catalogue | Matches the student's selected concept and brings work into the opening screen | One extra interaction reveals detailed project notes and skills |
 
 ## Reused components
 None required. Fonts: system font stack by default; if a web font is added it must contain Kazakh letters (ә, ғ, қ, ң, ө, ұ, ү, һ, і) and be listed in `LICENSES.md` with source, owner and license. Icons: own inline SVG, or a licensed set listed in `LICENSES.md`.

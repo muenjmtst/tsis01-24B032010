@@ -2,7 +2,7 @@
 
 | Item | Source | Owner or provenance | License or use in this project |
 | --- | --- | --- | --- |
-| Avatar and tab icon | `src/assets/avatar.svg` in the first site implementation, commit `4887709` | Generated illustration recorded in the Antigravity implementation | One local SVG used twice. No external icon pack or separate license declaration was found. Author confirmation of rights remains pending. |
+| DS monogram and tab icon | Local SVG in `src/assets/avatar.svg`, editorial redesign at `e4a6e91` | DS initials typeset in system Georgia in the project SVG | One local file used in the header and as the favicon. The original Antigravity portrait is preserved in commit `4887709`. |
 | Menu icon and decorative marks | Inline SVG in `src/index.html` and shapes in `src/css/styles.css`, commit `4887709` | First site implementation | Drawn from basic lines and CSS shapes. No external icon files are shipped. |
 | Font stack | System font names in `src/css/styles.css` and `src/assets/avatar.svg` | Fonts provided by the visitor's operating system or browser | The site references installed fonts. No font files are redistributed. |
 | Diagram and wireframe sources | `docs/diagrams/`, commit `c5dbd0f` | Project design materials prepared with Claude | Editable Mermaid and SVG sources. No explicit reuse license was supplied. |
